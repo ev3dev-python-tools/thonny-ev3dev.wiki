@@ -1,5 +1,12 @@
 The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO brick using the [Thonny Python IDE for beginners](http://thonny.org/).
 
+## Features
+* write an ev3 program
+* which supports 3 ways of running your ev3dev programs: on simulator, on EV3, on pc driving the EV3
+* your ev3 program can run in 3 different ways without the need to change a single line of code. This is possible by wrapping the ev3dev library in the ev3devcontext library which switches implementation details depending on the context how the program is run.
+* support for logging and easy retrieval of logs from ev3
+* Thonny uses the ev3dev program which lets you easily  upload/download/delete programs from the EV3 from your pc.
+
 ## 3 ways of running
 
 The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its own time and place which is explained in usage below.
