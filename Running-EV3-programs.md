@@ -19,8 +19,12 @@ The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its o
 3. **run from pc over a connection** (usb/bluetooth/wifi) 
     * see output or errors in python console
     * allows debugging of robot program
+    * the thonny-ev3dev plugin uses the RPyC protocol to remotely control the EV3. When running/debugging a program from Thonny in remote control mode then the program is run locally on the PC, but all the calls to the ev3dev API are forwarded to the EV3 using the RPyC protocol, so basically remotely steering the EV3.
     * needs [RPyCd server](https://rpyc.readthedocs.io/en/latest/)  running on your EV3, which you can easily install by patching your ev3dev image from Thonny
     * the ev3devcontext library will redirect calls using the RPyC protocol to the remote EV3 using the [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) locally.
+
+
+
     * ADVANTAGE: runs in real world on real robot  + direct io +  debugging
     * DISADVANTAGE: need real robot,  and  needs to stay connected!
 
