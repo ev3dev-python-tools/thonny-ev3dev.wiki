@@ -11,7 +11,7 @@ To list all subcommands run:
                   {list,upload,start,download,delete,cleanup,install_additions} ...
 
     positional arguments:
-      {list,upload,start,download,delete,cleanup,patch}
+      {list,upload,start,download,delete,cleanup,install_additions}
         list                list all files in home folder on ev3
         upload              upload file to ev3
         start               start file on ev3; must already be on ev3
