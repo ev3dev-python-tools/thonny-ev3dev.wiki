@@ -1,4 +1,4 @@
-# Thonny ev3dev: ev3dev plugin for Thonny Python IDE
+# thonny-ev3dev: plugin for Thonny for EV3
 
 The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO brick using the [Thonny Python IDE for beginners](http://thonny.org/).
 
