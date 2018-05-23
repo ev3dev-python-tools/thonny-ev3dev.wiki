@@ -12,20 +12,20 @@ The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO br
 ## 3 ways of running
 
 The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its own time and place which is explained in usage below.
-1. run on simulator (real robot is not used, but simulated!)
+1. **run on simulator** (real robot is not used, but simulated!)  ** ==> IN DEVELOPMENT <==**
     * see output or errors in python console within Thonny
     * allows debugging of robot program
     * ADVANTAGE: don't need real robot  + direct io +  debugging 
     * DISADVANTAGE: simulation never represents real world accurately
   
-2. run on robot  (robot may be disconnected)
+2. **run on robot**  (robot may be disconnected)
     * upload program to robot (robot must be connected)
     * from EV3's display start the program (robot doesn't have to be connected)<br>Note: you can also start the program on the EV3 from Thonny. (robot must be connected, but when program is running on EV3 you can disconnect; thonny only starts the program, but it runs on the EV3)
     * afterwards retrieve log of run in Thonny  (robot must connected to retrieve)
     * ADVANTAGE: runs in real world on real robot
     * DISADVANTAGE: need real robot  ,   NO direct io, but instead log afterwards  + NO debugging
    
-3. run from pc over a connection (usb/bluetooth/wifi) 
+3. **run from pc over a connection** (usb/bluetooth/wifi) 
     * see output or errors in python console
     * allows debugging of robot program
     * needs [RPyCd server](https://rpyc.readthedocs.io/en/latest/)  running on your ev3, which you can easily install by patching your ev3dev image from Thonny
