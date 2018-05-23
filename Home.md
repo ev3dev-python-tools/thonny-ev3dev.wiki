@@ -16,6 +16,7 @@ The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its o
 1. **run on simulator** (real robot is not used, but simulated!)  **IN DEVELOPMENT**
     * see output or errors in python console within Thonny
     * allows debugging of robot program
+    * the ev3devcontext library will redirect calls to the simulator
     * ADVANTAGE: don't need real robot  + direct io +  debugging 
     * DISADVANTAGE: simulation never represents real world accurately
   
@@ -23,6 +24,7 @@ The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its o
     * upload program to robot (robot must be connected)
     * from EV3's display start the program (robot doesn't have to be connected)<br>Note: you can also start the program on the EV3 from Thonny. (robot must be connected, but when program is running on EV3 you can disconnect; thonny only starts the program, but it runs on the EV3)
     * afterwards retrieve log of run in Thonny  (robot must connected to retrieve)
+    * the ev3devcontext library will redirect calls to the local [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python)
     * ADVANTAGE: runs in real world on real robot
     * DISADVANTAGE: need real robot  ,   NO direct io, but instead log afterwards  + NO debugging
    
@@ -30,6 +32,7 @@ The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its o
     * see output or errors in python console
     * allows debugging of robot program
     * needs [RPyCd server](https://rpyc.readthedocs.io/en/latest/)  running on your ev3, which you can easily install by patching your ev3dev image from Thonny
+    * * the ev3devcontext library will redirect calls using the RPyC protocol to the remote EV3 using the [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) locally.
     * ADVANTAGE: runs in real world on real robot  + direct io +  debugging
     * DISADVANTAGE: need real robot,  and  needs to stay connected!
 
