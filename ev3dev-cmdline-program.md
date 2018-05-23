@@ -8,7 +8,7 @@ To list all subcommands run:
 
     $ ev3dev --help
     usage: ev3dev [-h] [-a ADDRESS] [-u USERNAME] [-p PASSWORD]
-                  {list,upload,start,download,delete,cleanup,patch} ...
+                  {list,upload,start,download,delete,cleanup,install_additions} ...
 
     positional arguments:
       {list,upload,start,download,delete,cleanup,patch}
@@ -18,8 +18,8 @@ To list all subcommands run:
         download            download file from ev3
         delete              delete a file in home folder on ev3
         cleanup             delete all files in home folder on ev3
-        patch               patch the ev3 for thonny-ev3dev when just having
-                            installed a newly installed ev3dev image
+        install_additions   install additions on the ev3 for thonny-ev3dev when
+                            just having installed a newly installed ev3dev image
 
     optional arguments:
       -h, --help            show this help message and exit
