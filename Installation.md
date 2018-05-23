@@ -33,7 +33,7 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
   * Click Install button
   * Exit Thonny and start it again
 
-* Install thonny-ev3dev plugin additions to the ev3dev sdcard 
+* From within the Thonny IDE give the command to install the thonny-ev3dev plugin additions to the ev3dev sdcard 
 
   * Tools > Install thonny-ev3dev plugin additions to the ev3dev sdcard  
 
