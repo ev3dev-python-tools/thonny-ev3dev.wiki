@@ -18,5 +18,5 @@ The official ev3dev tutorial for setting up [USB tethering is here](http://www.e
 * In the menu select:
   * Wireless and Networks > Tethering > Gadget : click ‘enter/OK’ button to enable (if not yet enabled)
   * Note: switching between enable / disable does not work without rebooting
-* Then EV3 setups a LAN where EV3 has IP address 192.168.0.1 and the EV3 brick is also the router of this LAN
+* Then EV3 setups a LAN where the EV3 has IP address 192.168.0.1 and the EV3 brick is also the router of this LAN
 * This IP address is shown on top of screen when not connected to notebook/PC via USB – it disappears when connected via USB
