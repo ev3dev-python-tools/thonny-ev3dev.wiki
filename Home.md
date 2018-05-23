@@ -20,4 +20,4 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 * support for **logging** and easy retrieval of logs from ev3
 * uses the ev3devcmd library which lets you **easily upload/start/download/delete/cleanup programs** from the EV3 using a press of a button within Thonny. 
 * the **ev3dev cmdline program**, which also uses the ev3devcmd library, making possible upload/start/download/delete/cleanup programs from the EV3 using a command shell on your PC.
-* Thonny uses the RPyC protocol to remotely control the EV3. When running/debugging a program from thonny in remote control mode then the program is run locally on the PC, but all the calls to the ev3dev API are forwarded to the EV3 using the RPyC protocol, so basicly remotely steering the EV3. 
+ 
