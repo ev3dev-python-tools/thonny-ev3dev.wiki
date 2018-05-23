@@ -1,4 +1,4 @@
-## 3 ways of running ev3 programs
+## 3 ways of running EV3 programs
 
 The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its own time and place which is explained in usage below.
 1. **run on simulator** (real robot is not used, but simulated!)  **IN DEVELOPMENT**
@@ -19,7 +19,7 @@ The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its o
 3. **run from pc over a connection** (usb/bluetooth/wifi) 
     * see output or errors in python console
     * allows debugging of robot program
-    * needs [RPyCd server](https://rpyc.readthedocs.io/en/latest/)  running on your ev3, which you can easily install by patching your ev3dev image from Thonny
+    * needs [RPyCd server](https://rpyc.readthedocs.io/en/latest/)  running on your EV3, which you can easily install by patching your ev3dev image from Thonny
     * the ev3devcontext library will redirect calls using the RPyC protocol to the remote EV3 using the [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) locally.
     * ADVANTAGE: runs in real world on real robot  + direct io +  debugging
     * DISADVANTAGE: need real robot,  and  needs to stay connected!
