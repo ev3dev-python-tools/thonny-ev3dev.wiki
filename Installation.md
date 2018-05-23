@@ -1,3 +1,14 @@
+## Install Ev3dev operating system on sdcard
+
+
+The thonny-ev3dev plugin requires an alternative operating system from a microSD card, called ev3dev, which makes it possible to run, a Debian Linux-based operating system. The ev3dev operating system runs from a microSD card and doesn’t ever touch the firmware installed on the EV3. 
+
+The thonny-ev3dev plugin requires a pretty new version of ev3dev you can download [here](https://oss.jfrog.org/list/oss-snapshot-local/org/ev3dev/brickstrap/2018-05-06/snapshot-ev3dev-stretch-ev3-generic-2018-05-05.img.xz).
+
+Instructions how to install the ev3dev  image on the microSD card are here: http://www.ev3dev.org/docs/getting-started/
+
+Note: thonny-ev3dev requires a least the stretch version of ev3dev because it uses the new brickrun utility to supply starting the program on the ev3 remotely from the Thonny IDE, which then executes in the exact same way on the EV3 as if it was started from the brickman GUI on the EV3 itself. 
+
 ## Install Thonny with ev3dev plugin
 
 Thonny is an Integrated Development Environment (IDE) for Python.  
