@@ -7,7 +7,9 @@ It’s not firmware
 
 It’s more like dual-boot. ev3dev runs from a microSD card and doesn’t ever touch the firmware installed on the EV3. To switch back, you just shut down and remove the microSD card - no flashing required.
 
+[test](https://github.com/harcokuppens/thonny-ev3dev/wiki/Running-EV3-programs)
 
+[test2](Running-EV3-programs)
 
 ## Features
 * write an ev3 program using the **ev3devcontext API**
