@@ -38,4 +38,4 @@ The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its o
 
 ## Usage
 
-In a classroom with students where have a limited set of robots it is advised to start programming the robot with 1)  because then you don't need robot. When your program runs ok in the simulator you could  then develop in real world with 2). Only use 3) if the program has problems in the real world which cannot be solved in the simulator. However if you have a convenient connection setup, then you could use 3) instead of 2) when developing. But at the end method 2) is the way we run the robot when delivering production code.
+In a classroom with students where have a limited set of robots it is advised to start programming the robot with 1)  because then you don't need robot. When your program runs ok in the simulator you could  then develop in the real world with 2). Only use 3) if the program has problems in the real world which cannot be solved in the simulator. However if you have a convenient connection setup, then you could use 3) instead of 2) when developing. But at the end method 2) is the way we run the robot when delivering production code.
