@@ -3,7 +3,7 @@
 
 The thonny-ev3dev plugin requires an alternative operating system from a microSD card, called ev3dev, which makes it possible to run, a Debian Linux-based operating system. The ev3dev operating system runs from a microSD card and doesn’t ever touch the firmware installed on the EV3. 
 
-The thonny-ev3dev plugin requires a pretty new version of ev3dev.
+The thonny-ev3dev plugin requires a pretty new version of ev3dev:
 
 1. download [image here](https://oss.jfrog.org/list/oss-snapshot-local/org/ev3dev/brickstrap/2018-05-06/snapshot-ev3dev-stretch-ev3-generic-2018-05-05.img.xz)
 
