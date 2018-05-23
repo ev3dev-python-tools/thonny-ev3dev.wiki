@@ -1,9 +1,9 @@
-# thonny-ev3dev: plugin for Thonny for EV3
+# Thonny-ev3dev: plugin for Thonny for EV3
 
 The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO brick using the [Thonny Python IDE for beginners](http://thonny.org/). 
 
 
-## ev3dev
+## Ev3dev
 
 The plugin uses the [python ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) which requires an alternative operating system from a microSD card, called [ev3dev](http://www.ev3dev.org/), which makes it possible to run , a Debian Linux-based operating system. 
 
