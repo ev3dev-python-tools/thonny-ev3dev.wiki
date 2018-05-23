@@ -1,3 +1,4 @@
+## 3 ways of running ev3 programs
 
 The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its own time and place which is explained in usage below.
 1. **run on simulator** (real robot is not used, but simulated!)  **IN DEVELOPMENT**
