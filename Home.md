@@ -5,7 +5,9 @@ The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO br
 * which supports 3 ways of running your ev3dev programs: on simulator, on EV3, on pc driving the EV3
 * your ev3 program can run in 3 different ways without the need to change a single line of code. This is possible by wrapping the ev3dev library in the ev3devcontext library which switches implementation details depending on the context how the program is run.
 * support for logging and easy retrieval of logs from ev3
-* Thonny uses the ev3dev program which lets you easily  upload/download/delete programs from the EV3 from your pc.
+* Thonny uses the ev3devcmd library which lets you easily  upload/download/delete/cleanup programs from the EV3 using a press of a button within Thonny.
+* using the ev3dev program, which also uses the ev3devcmd library, you can also  upload/download/delete/cleanup programs from the EV3 using a command shell on your pc.
+ 
 
 ## 3 ways of running
 
