@@ -1,8 +1,8 @@
 
 
-## Thonny
+## Thonny  http://thonny.org/
 
-Thonny is an Integrated Development Environment (IDE) for Python. http://thonny.org/ 
+Thonny is an Integrated Development Environment (IDE) for Python.  
 See the demo video at the website http://thonny.org/ which explains Thonny nicely.
 
 * Download and install tool (see top of main page)
