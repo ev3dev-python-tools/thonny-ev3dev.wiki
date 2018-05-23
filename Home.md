@@ -12,7 +12,7 @@ The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO br
 ## 3 ways of running
 
 The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its own time and place which is explained in usage below.
-1. **run on simulator** (real robot is not used, but simulated!)  ** ==> IN DEVELOPMENT <==**
+1. **run on simulator** (real robot is not used, but simulated!)  **IN DEVELOPMENT**
     * see output or errors in python console within Thonny
     * allows debugging of robot program
     * ADVANTAGE: don't need real robot  + direct io +  debugging 
