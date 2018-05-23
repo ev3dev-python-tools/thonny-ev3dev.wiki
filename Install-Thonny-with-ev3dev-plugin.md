@@ -15,7 +15,7 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
   * Click Search button
   * Click Install button
   * Exit Thonny and start it again
-* Within the Thonny IDE install the thonny-ev3dev plugin 
+* Within the Thonny IDE install the thonny-ev3dev plugin for easy programming the EV3 
   * Tools > Manage plug-ins <br>Notice: not Manage packages, we are now extending the IDE.
   * In the pop-up window, type om Search box: thonny-ev3dev
   * Click Search button – should find https://github.com/harcokuppens/thonny-ev3dev 
