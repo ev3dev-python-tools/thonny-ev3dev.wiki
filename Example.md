@@ -126,3 +126,4 @@ On the Thonny's Shell panel we can follow the stdout(print) and stderr(log+error
     starwars
     [INFO] starwars song
 
+The program is running on the PC, and the EV3 is really just a slave getting commands from its PC master so now and then.
