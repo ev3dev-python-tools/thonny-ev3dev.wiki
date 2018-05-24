@@ -108,3 +108,21 @@ Notice that the DEBUG messages are not logged!
   
 
 ## On the PC remotely steering the EV3  
+
+ When running/debugging a program from Thonny in remote control mode then the program is run locally on the PC, but all the calls to the ev3devcontext library are forwarded to the EV3 using the RPyC protocol, so basically remotely steering the EV3.
+
+So when we press the "Run in remote control mode" button the program will be started on the PC,
+and we won't see any change on the display of the EV3. Though the EV3 will beep, and the after 3 seconds will
+play the starwars song.
+
+On the Thonny's Shell panel we can follow the stdout(print) and stderr(log+errors) output which the program produces when running:
+
+  >>> %Ev3RemoteRun starwars.py
+  start program
+  [CRITICAL] critical msg
+  [INFO] info msg
+  [WARNING] warn msg
+  [ERROR] error msg
+  starwars
+  [INFO] starwars song
+
