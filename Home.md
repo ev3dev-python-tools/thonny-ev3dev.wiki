@@ -13,6 +13,11 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 ## Features ev3dev plugin
 * write an EV3 program using the **ev3devcontext API**
 * then your EV3 program can run in different ways **without the need to change a single line of code.** This is possible by wrapping the [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) in the ev3devcontext library which switches implementation details depending on the context how the program is run.
+Thus instead of `import ev3dev.ev3 as ev3` you use
+
+        import ev3devcontext 
+        ev3=ev3devcontext.getEV3API()
+
 * support for [3 ways of running](Running-EV3-programs) your ev3 programs: 
   * on simulator, **IN DEVELOPMENT**
   * on EV3, 
