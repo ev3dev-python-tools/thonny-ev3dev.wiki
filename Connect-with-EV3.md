@@ -7,7 +7,7 @@ The thonny-ev3dev plugin assumes by default that you use [USB tethering](http://
 With same settings you can also use [bluetooth tethering](http://www.ev3dev.org/docs/tutorials/using-bluetooth-tethering/) mode, but we prefer USB tethering because that is easier to setup and use.
 
 However if you want to use a different connection with different ip address or credentials you can change this 
-in the Thonny option/preferences window in the Ev3dev tab. 
+in the Thonny option/preferences window in the Ev3dev tab. However it is wise to stick to the user 'robot', because the ev3dev GUI shown on the ev3 brick by default looks for programs in that user's home folder.
    
 ## Quickly setup USB tethering
 
