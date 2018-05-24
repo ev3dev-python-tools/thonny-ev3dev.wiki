@@ -27,13 +27,14 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
   * In the pop-up window, type om Search box: rpyc  
   * Click Search button
   * Click Install button
-  * Exit Thonny and start it again
+  
 * Within the Thonny IDE install the thonny-ev3dev plugin for easy programming the EV3 
   * Tools > Manage plug-ins <br>Notice: not Manage packages, we are now extending the IDE.
   * In the pop-up window, type om Search box: thonny-ev3dev
   * Click Search button – should find https://github.com/harcokuppens/thonny-ev3dev 
   * Click Install button
-  * Exit Thonny and start it again
+
+* Exit Thonny and start it again (plugins are loaded at startup)
 
 * Connect the Thonny IDE to the EV3 brick as described [here](Connect-with-EV3)
 
