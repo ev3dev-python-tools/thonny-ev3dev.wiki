@@ -32,10 +32,12 @@ ev3.Sound.beep().wait()
 
 logger.debug("sleep")
 sleep(3)
-logger.info("starwars song")
+
 
 # print to screen, doesn't get logged 
 print("starwars")
+
+logger.info("starwars song")
 
 ev3.Sound.tone([
     (392, 350, 100), (392, 350, 100), (392, 350, 100), (311.1, 250, 100),
