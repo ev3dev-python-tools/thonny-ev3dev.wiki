@@ -23,6 +23,8 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 * the ev3dev plugin wants to make things as easy as possible. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
 * the ev3dev plugin by default use USB tethering but using a dialog lets you configure other ways to [connect with the EV3](Connect-with-EV3)
  
-* Installation
+# Installation
 
-For installation of the thonny-ev3dev plugin follow the instruction at the wiki's [Installation](Installation) page
+For installation of the thonny-ev3dev plugin follow the instruction at the wiki's [Installation](Installation) page.
+
+After the installation is try out the [example](Example)
