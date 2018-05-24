@@ -117,12 +117,12 @@ play the starwars song.
 
 On the Thonny's Shell panel we can follow the stdout(print) and stderr(log+errors) output which the program produces when running:
 
-  >>> %Ev3RemoteRun starwars.py
-  start program
-  [CRITICAL] critical msg
-  [INFO] info msg
-  [WARNING] warn msg
-  [ERROR] error msg
-  starwars
-  [INFO] starwars song
+    >>> %Ev3RemoteRun starwars.py
+    start program
+    [CRITICAL] critical msg
+    [INFO] info msg
+    [WARNING] warn msg
+    [ERROR] error msg
+    starwars
+    [INFO] starwars song
 
