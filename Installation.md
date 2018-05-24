@@ -41,9 +41,10 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
 
 * You are now finished installing.
 
-## Afterword 
+## Epilogue 
 
-We now only are going to explain here why the thonny-ev3dev plugin additions are needed.
+Why are the thonny-ev3dev plugin additions needed?
+
 The thonny-ev3dev plugin makes it more easier to program the EV3. However to make it more easier 
 some small additions to the ev3dev operating system are needed:
 * the thonny-ev3dev plugin supports write one program but run in 3 different ways by using the ev3devcontext library. This library is installed in Thonny by the plugin, however it needs also be installed on the EV3. 
