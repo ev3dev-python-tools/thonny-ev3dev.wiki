@@ -21,4 +21,5 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 * uses the ev3devcmd library which lets you **easily upload/start/download/delete/cleanup programs** from the EV3 using a press of a button within Thonny. 
 * the **ev3dev cmdline program**, which also uses the ev3devcmd library, making possible upload/start/download/delete/cleanup programs from the EV3 using a command shell on your PC.
 * the ev3dev plugin wants to make things as easy as possible. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
+* the ev3dev plugin by default use USB tethering but using a dialog lets you configure other ways to [connect with the EV3](Connect-with-EV3)
  
