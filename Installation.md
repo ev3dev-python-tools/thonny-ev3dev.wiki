@@ -55,7 +55,7 @@ Thus without installing the additions:
 * not working 
   * remote control mode to run/debug program on pc but steering the EV3 remotely
   * start command;  starts program on EV3 remotely from pc
-* still working
+* still working using standard ev3dev library in code
   * upload script to EV3
   * fetch log file from EV3 
   * cleanup EV3 
