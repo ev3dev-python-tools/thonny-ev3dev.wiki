@@ -71,9 +71,34 @@ TODO: simulator in development
 
 ## On the EV3  
 
-When we start the program:
+First upload the program with Thonny using the upload button.
+After uploading we will see "starwars.py" listed on the EV3 in the "File Browser".
+
+Then we have two possible ways to start the program:
+* pressing the "start" button in Thonny ( button with lightning icon)
+* on the EV3 open the "File Browser" > select "Starwars" > press "ENTER button"
+
+When we start the program we will see on the EV3:
 * an empty screen is opened (takes several seconds)
 * the text "start program" is displayed on the screen
 * a beep sound is played
+* sleeps 3 seconds
+* the text "starwars" is displayed on the screen
+* the starwars song is played
+
+After the program has finished the Brickman GUI is display again on the EV3,
+so when we see that we know the program is finished. However by pressing the
+backspace button we stop a program earlier. Brickman will take care of stopping all
+sound/motors etc... for us.  Eg. if we would stop the program halfway the starwars song,
+then Brickman will stop the song for us.
+
+If either any errors happened or any logging information is generated then an so called '.err.log' file gets created on the EV3. After running the starwars program we will see a file "starwars.py.err.log" on the EV3.
+
+We can now press the LOG button with Thonny to fetch this log file to our pc for inspecting it. 
+
+The content of "starwars.py.err.log":
+
+  
+
 
 ## On the PC remotely steering the EV3  
