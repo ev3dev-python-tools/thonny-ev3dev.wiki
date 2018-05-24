@@ -27,4 +27,4 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 For installation of the thonny-ev3dev plugin follow the instruction at the wiki's [Installation](Installation) page.
 
-After the installation is try out the [example](Example)
+After the installation is try out the [example](Example).
