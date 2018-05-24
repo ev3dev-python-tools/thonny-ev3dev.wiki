@@ -13,16 +13,21 @@ ev3=ev3devcontext.getEV3API()
 # get logger without times
 logger=ev3devcontext.getLogger(timing=False)
 
-#levels: DEBUG,INFO,WARNING,ERROR,CRITICAL
-
-## uncomment next two line to only show log messages from level INFO or higher
-#import logging
-#logger.setLevel(logging.INFO)
+# all possible levels: DEBUG,INFO,WARNING,ERROR,CRITICAL
+# only show log messages from level INFO or higher
+import logging
+logger.setLevel(logging.INFO)
 
 ## uncomment next line to disable logging
 #logger.disabled=True;
 
-logger.info("beep")
+logger.debug("debug msg")
+logger.critical("critical msg")
+logger.info("info msg")
+logger.warn("warn msg")
+logger.error("error msg")
+
+# play beep sound 
 ev3.Sound.beep().wait()
 
 logger.debug("sleep")
@@ -52,14 +57,6 @@ ev3.Sound.tone([
     (392, 350, 100), (311.13, 250, 100), (466.16, 25, 100),
     (392.00, 300, 150), (311.13, 250, 100), (466.16, 25, 100), (392, 700)
     ]).wait()
-
-
-logger.debug("debug msg")
-logger.critical("critical msg")
-logger.info("info msg")
-logger.warn("warn msg")
-logger.error("error msg")
-
 ```
 
 # Showing how a single example program can be run in the 3 different ways on the EV3.
