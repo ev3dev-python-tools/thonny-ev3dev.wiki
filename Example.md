@@ -4,6 +4,8 @@
 ```python
 #!/usr/bin/env python3
 
+print("start program")
+
 from time import sleep
 
 # get ev3dev library in current context
@@ -69,5 +71,9 @@ TODO: simulator in development
 
 ## On the EV3  
 
+When we start the program:
+* an empty screen is opened (takes several seconds)
+* the text "start program" is displayed on the screen
+* a beep sound is played
 
 ## On the PC remotely steering the EV3  
