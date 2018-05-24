@@ -98,7 +98,13 @@ We can now press the LOG button with Thonny to fetch this log file to our pc for
 
 The content of "starwars.py.err.log":
 
-  
+    [CRITICAL] critical msg
+    [INFO] info msg
+    [WARNING] warn msg
+    [ERROR] error msg
+    [INFO] starwars song
 
+Notice that the DEBUG messages are not logged!
+  
 
 ## On the PC remotely steering the EV3  
