@@ -59,5 +59,4 @@ Thus without installing the additions:
   * upload script to EV3
   * fetch log file from EV3 
   * cleanup EV3 
-however upload script,download log ,and cleanup EV3 commands just work
  
