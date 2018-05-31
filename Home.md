@@ -12,7 +12,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 ## Features thonny-ev3dev plugin
 * like Thonny the thonny-ev3dev plugin aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
-* to keep coding simple the thonny-ev3dev plugin uses the [ev3devcontext library](ev3devcontext):
+* to keep coding simple use the [ev3devcontext library](ev3devcontext):
     * instead of `import ev3dev.ev3 as ev3` you use
 
             import ev3devcontext 
