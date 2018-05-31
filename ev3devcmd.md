@@ -4,7 +4,7 @@ The ev3devcmd package delivers
 
 The ev3devcmd library lets you integrate support for the EV3 into an IDE. The ev3dev command-line tool lets you use the functionality of the ev3devcmd library on the command-line.
 
-The ev3devcmd package depends on the  [python-ev3dev package](https://github.com/ev3dev/ev3dev-lang-python), the [paramiko package](https://github.com/paramiko/paramiko) and the [ev3devcontext package](ev3devcontext).
+The ev3devcmd package depends on the  [python-ev3dev](https://github.com/ev3dev/ev3dev-lang-python) package, the [paramiko](https://github.com/paramiko/paramiko) package and the [ev3devcontext](ev3devcontext) package.
 
 # ev3dev command-line program
 
