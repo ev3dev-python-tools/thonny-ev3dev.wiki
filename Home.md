@@ -49,7 +49,9 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
    * upload/start/stop/download/delete/cleanup programs on the EV3 using a command-line shell on your PC. 
    * use just any editor together with the ev3dev command-line tool. You don't really need Thonny! All functionality is provided in the [ev3devcmd](ev3devcmd) and [ev3devcontext](ev3devcontext) libraries.  For details see the [use without IDE](use-without-IDE) page.
 
-* the "stop" action is an **universal stop command**. Meaning that independent of what context you EV3 program is running it does it best to stop everything running.  For example when doing a remote control run then the stop command stops the control program running on the PC. But it also does remote calls to the EV3 to stop the motors which could have been left running. So it always does it best to stop everything no matter the context.
+* the thonny-ev3dev plugin changes the "stop" action into an **universal stop command**. Meaning that independent of what context you EV3 program is running it does it best to stop everything running.  For example when doing a remote control run then the stop command stops the control program running on the PC. But it also does remote calls to the EV3 to stop the motors which could have been left running. So it always does it best to stop everything no matter the context.
+
+* sometimes the EV3 acts strange. The thonny-ev3dev plugin support a menu item "Tools > Soft reset the EV3" to do a quick soft reset. This may resolve the problem faster then rebooting the EV3 which takes around a minute.
  
 # Installation
 
