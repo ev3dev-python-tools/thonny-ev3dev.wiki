@@ -19,6 +19,8 @@ Thus instead of using 'import ev3dev.ev3 as ev3' you use
         import ev3devcontext 
         ev3=ev3devcontext.getEV3API()
 
+When not using an IDE but running the programs from a command-line shell then also read [switch ev3devcontext mode on pc](use-without-IDE#switch-ev3devcontext-mode-on-pc).
+
 ## Wrapped implementations
 
 The ev3devcontext library wraps 
