@@ -1,0 +1,58 @@
+The ev3devcmd package delivers 
+   * the ev3devcmd library delivering the commands {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
+   * the ev3dev commandline tool wrapping  the ev3devcmd library for easy access on the commandline
+
+The ev3devcmd library lets you integrate support for the EV3 into an IDE. The ev3dev commandline tool lets you use the functionality of the ev3devcmd library on the commandline.
+
+# ev3dev cmdline program
+
+The ev3dev cmdline program uses the ev3devcmd library to make it possible to upload/start/download/delete/cleanup programs from the EV3 using a command shell on your PC.
+
+The ev3dev cmdline programs support for each action of upload/start/download/delete a subcommand.
+To list all subcommands run:
+
+    $ ev3dev --help
+    usage: ev3dev [-h] [-a ADDRESS] [-u USERNAME] [-p PASSWORD]
+                  {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
+                  ...
+
+    commands to upload/start/download/delete/cleanup programs on the EV3
+
+    positional arguments:
+      {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
+        list                list all files in home folder on EV3
+        upload              upload file to EV3
+        start               start file on EV3; must already be on EV3
+        download            download file from EV3
+        delete              delete a file in home folder on EV3
+        cleanup             delete all files in home folder on EV3
+        install_additions   install additions on the EV3 for thonny-ev3dev when
+                            just having installed a newly installed EV3dev image
+        softreset           soft reset of the EV3 (stop programs,rpyc started
+                            sound/motors,restart brickman and rpycd service)
+        stop                stop all programs on the EV3 (also rpyc started
+                            sound/motors)
+
+    optional arguments:
+      -h, --help            show this help message and exit
+      -a ADDRESS, --address ADDRESS
+                            network address of EV3. Can also be set with EV3IP
+                            environment variable.
+      -u USERNAME, --username USERNAME
+                            username used to login with ssh on EV3. Can also be
+                            set with EV3USERNAME environment variable.
+      -p PASSWORD, --password PASSWORD
+                            password used to login with ssh on EV3. Can also be
+                            set with EV3PASSWORD environment variable.  
+
+To list help for a specific subcommand use the '--help' option after the subcommand. Eg.
+
+    $ ev3dev upload --help
+    usage: ev3dev upload [-h] [-f] file
+
+    positional arguments:
+      file
+
+    optional arguments:
+      -h, --help   show this help message and exit
+      -f, --force  overwrite file if already exist
