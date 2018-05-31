@@ -10,8 +10,8 @@ The thonny-ev3dev plugin uses the [python ev3dev library](https://github.com/ev3
 Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating system runs from a microSD card and doesn’t ever touch the firmware installed on the EV3. To switch back, you just shut down and remove the microSD card - no flashing required.
 
 
-## Features ev3dev plugin
-* Like Thonny the ev3dev plugin aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
+## Features thonny-ev3dev plugin
+* Like Thonny the thonny-ev3dev plugin aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
 * To keep coding simple the thonny-ev3dev plugin uses the **[ev3devcontext](ev3devcontext) library**.<br> Thus instead of `import ev3dev.ev3 as ev3` you use
 
         import ev3devcontext 
