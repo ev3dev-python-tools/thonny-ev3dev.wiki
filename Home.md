@@ -29,7 +29,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 * the thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into Thonny using nice buttons, menus and magic commands. This allows you to **easily upload/start/download/delete/cleanup programs** on the EV3 using a press of a button within Thonny.
 
-* the thonny-ev3dev plugin gives you extra magic commands in its Python Shell:
+* the thonny-ev3dev plugin gives you **extra magic commands** in its Python Shell:
 
         >>> %help
         magic commands:
