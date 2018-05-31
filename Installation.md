@@ -45,6 +45,8 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
 
 ## Epilogue 
 
+Note that you can also install the ev3dev additions with the ev3dev commandline tool. The thonny-ev3dev plugin and the ev3dev commandline tool both use the ev3devcmd library to implement this functionality. For details see the [use without IDE](use-without-IDE) page.
+
 Why are the ev3dev additions needed?
 
 The thonny-ev3dev plugin makes it more easier to program the EV3, however to achieve this 
@@ -52,9 +54,6 @@ some small additions to the ev3dev operating system are needed:
 * the thonny-ev3dev plugin supports write one program but run in 3 different ways by using the ev3devcontext library. This library needs to be installed on the EV3. 
 * the thonny-ev3dev plugin supports running an EV3 program from the pc over a connection remotely steering the EV3. However to supply this mode the ev3dev operating system must run a RPyC server. This service must be configured to automatically run on the EV3.
 * the thonny-ev3dev plugin supports remotely starting an EV3 program on the EV3 from the Thonny IDE. To implement this the ev3dev operating system needs the brickmanrun program installed.
-
-Note that you can also install the ev3dev additions with the ev3dev commandline tool. The thonny-ev3dev plugin and the ev3dev commandline tool both use the ev3devcmd library to implement this functionality. For details see the [use without IDE](use-without-IDE) page.
-
 
 Thus without installing the additions:
 * not working 
