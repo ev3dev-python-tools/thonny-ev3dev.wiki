@@ -10,7 +10,7 @@ The thonny-ev3dev plugin gives you 3 ways to run an EV3 program ; each has its o
   
 2. **run on robot**  (robot may be disconnected)
     * upload program to robot (robot must be connected)
-    * from EV3's display start the program (robot doesn't have to be connected)<br>Note: you can also start the program on the EV3 from Thonny. (robot must be connected, but when program is running on EV3 you can disconnect; thonny only starts the program, but it runs on the EV3)
+    * from EV3's display start the program (robot doesn't have to be connected)<br>Note: you can also start the program on the EV3 from Thonny. (robot must be connected, but when program is running on EV3 you can disconnect; Thonny only starts the program, but it runs on the EV3)
     * afterwards retrieve log of run in Thonny  (robot must connected to retrieve)
     * the ev3devcontext library will redirect calls to the local [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python)
     * **ADVANTAGE**: runs in real world on real robot
