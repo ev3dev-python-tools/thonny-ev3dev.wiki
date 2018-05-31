@@ -45,8 +45,6 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
 
 ## Epilogue 
 
-Note that you can also install the ev3dev additions with the ev3dev commandline tool. The thonny-ev3dev plugin and the ev3dev commandline tool both use the ev3devcmd library to implement this functionality. For details see the [use without IDE](use-without-IDE) page.
-
 Why are the ev3dev additions needed?
 
 The thonny-ev3dev plugin makes it more easier to program the EV3, however to achieve this 
@@ -63,4 +61,7 @@ Thus without installing the additions:
   * upload script to EV3
   * fetch log file from EV3 
   * cleanup EV3 
+
+
+Note that you can also install the ev3dev additions with the ev3dev command-line tool. The thonny-ev3dev plugin and the ev3dev command-line tool both use the ev3devcmd library to implement this functionality. The thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into Thonny using nice buttons, menus and magic commands. For details see the [use without IDE](use-without-IDE) page.
  
