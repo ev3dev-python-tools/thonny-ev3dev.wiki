@@ -12,20 +12,20 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 ## Features ev3dev plugin
 * Like Thonny the ev3dev plugin aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
-* To keep coding simple the thonny-ev3dev plugin uses the **ev3devcontext API**.<br> Thus instead of `import ev3dev.ev3 as ev3` you use
+* To keep coding simple the thonny-ev3dev plugin uses the **[ev3devcontext](ev3devcontext)**.<br> Thus instead of `import ev3dev.ev3 as ev3` you use
 
         import ev3devcontext 
         ev3=ev3devcontext.getEV3API()
 
-* then your EV3 program can run in different ways **without the need to change a single line of code.** By wrapping the [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) in the ev3devcontext library then internal the ev3devcontext library can switch the implementation depending on the environmental context the program is run.
+* then your EV3 program can run in different ways **without the need to change a single line of code.** By wrapping the [ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) in the [ev3devcontext](ev3devcontext) library then internal the ev3devcontext library can switch the implementation depending on the environmental context the program is run.
 * this allows for support for [3 ways of running](Running-EV3-programs) your ev3 programs: 
   * on Simulator, **IN DEVELOPMENT**
   * on EV3, 
   * on PC remotely steering the EV3
 * support for **logging** and easy retrieval of logs from ev3
 * the ev3dev plugin by default uses USB tethering but using a dialog lets you configure other ways to [connect with the EV3](Connect-with-EV3)
-* uses the ev3devcmd library which lets you **easily upload/start/download/delete/cleanup programs** on the EV3 using a press of a button within Thonny. 
-* the **ev3dev command-line program**, which also uses the ev3devcmd library, lets you 
+* uses the [ev3devcmd](ev3devcmd) library which lets you **easily upload/start/download/delete/cleanup programs** on the EV3 using a press of a button within Thonny. 
+* the **[ev3dev](ev3devcmd) command-line program**, which also uses the ev3devcmd library, lets you 
    * upload/start/download/delete/cleanup programs on the EV3 using a command shell on your PC. 
    * use just any editor together with the ev3dev command-line tool. You don't really need Thonny! All functionality is provided in the [ev3devcmd](ev3devcmd) and [ev3devcontext](ev3devcontext) libraries.  For details see the [use without IDE](use-without-IDE) page.
 
