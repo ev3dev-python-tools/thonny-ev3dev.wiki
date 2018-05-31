@@ -1,7 +1,7 @@
 The basic functionality is delivered by the ev3devcmd and the ev3devcontext packages. 
 * the ev3devcmd package delivers 
    * the ev3devcmd library delivering the commands {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
-   * the ev3dev commandline tool wrapping  the ev3devcmd library for easy access on the commandline
+   * the ev3dev command-line tool wrapping  the ev3devcmd library for easy access on the command-line
 * the ev3devcontext package delivers the ev3devcontext library which enables your EV3 program to run in different contexts without changing a line of code.
 
 The thonny-ev3dev plugin just integrates the  functionality of the ev3devcmd library into Thonny using nice buttons, menus and magic commands. The ev3devcontext library must be used when writing EV3 programs. 
