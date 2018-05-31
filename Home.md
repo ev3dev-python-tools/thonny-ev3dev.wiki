@@ -27,7 +27,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 * uses the ev3devcmd library which lets you **easily upload/start/download/delete/cleanup programs** on the EV3 using a press of a button within Thonny. 
 * the **ev3dev command-line program**, which also uses the ev3devcmd library, lets you 
    * upload/start/download/delete/cleanup programs on the EV3 using a command shell on your PC. 
-   * use just any editor together with the ev3dev command-line tool. You don't really need Thonny! All functionality is provided in the ev3devcmd and ev3devcontext libraries.  For details see the [use without IDE](use-without-IDE) page.
+   * use just any editor together with the ev3dev command-line tool. You don't really need Thonny! All functionality is provided in the [ev3devcmd] and ev3devcontext libraries.  For details see the [use without IDE](use-without-IDE) page.
 
 
  
