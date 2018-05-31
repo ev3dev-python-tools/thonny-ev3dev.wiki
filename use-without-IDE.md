@@ -12,9 +12,9 @@ This also means that instead of Thonny you can just use any editor with the ev3d
 
 However an IDE can be more convenient sometimes. For example it automatically switches running mode for you by just pressing the right button.
 
-## switch ev3devcontext mode on PC
+## Switch ev3devcontext mode on PC
 
-For example to run an EV3 program, using the on the PC which remotely steers the EV3 you have to inform the ev3devcontext library to switch to this mode. By default when running an EV3 program on the PC it would use the simulator. To make the ev3devcontext to switch mode to remotely steering you have to set the EV3MODE environment variable when running the program. 
+To run an EV3 program, using the on the PC which remotely steers the EV3 you have to inform the ev3devcontext library to switch to this mode. By default when running an EV3 program on the PC it would use the simulator. To make the ev3devcontext to switch mode to remotely steering you have to set the EV3MODE environment variable when running the program. 
 
 Run on PC on simulator:
 
