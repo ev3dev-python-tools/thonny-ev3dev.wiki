@@ -11,7 +11,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 
 ## Features thonny-ev3dev plugin
-* like Thonny the thonny-ev3dev plugin aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
+* the thonny-ev3dev plugin just like Thonny aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
 * to run your EV3 program **in different contexts without the need to change a single line of code** simply use the [ev3devcontext library](ev3devcontext):
     * instead of `import ev3dev.ev3 as ev3` you use
 
@@ -25,7 +25,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
       * on PC remotely steering the EV3  
 
 * support for **logging** and easy retrieval of logs from the EV3. See the [Example page](Example).
-* the ev3dev plugin by default uses **USB tethering** but using a dialog lets you configure other ways to [connect with the EV3](Connect-with-EV3)
+* the thonny-ev3dev plugin by default uses **USB tethering** but using a dialog lets you configure other ways to [connect with the EV3](Connect-with-EV3)
 
 * the thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into Thonny using nice buttons, menus and magic commands. This allows you to **easily upload/start/download/delete/cleanup programs** on the EV3 using a press of a button within Thonny.
 
