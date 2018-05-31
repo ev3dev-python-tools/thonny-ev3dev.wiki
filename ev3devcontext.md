@@ -10,7 +10,7 @@ However to keep coding the EV3 simple we want to run the **same** program in the
 To allow programming the EV3 the same way in the above mentioned contexts the ev3dev plugin uses the ev3devcontext library to automatically switch the implementation for its current context. 
 Thus we can state:
 
-  using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
+> using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
 
 ## Usage 
 
