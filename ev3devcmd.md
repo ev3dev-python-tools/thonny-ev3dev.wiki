@@ -1,15 +1,15 @@
 The ev3devcmd package delivers 
    * the **ev3devcmd library** delivering the commands {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
-   * the **ev3dev commandline tool** wrapping  the ev3devcmd library for easy access on the commandline
+   * the **ev3dev command-line tool** wrapping  the ev3devcmd library for easy access on the command-line
 
-The ev3devcmd library lets you integrate support for the EV3 into an IDE. The ev3dev commandline tool lets you use the functionality of the ev3devcmd library on the commandline.
+The ev3devcmd library lets you integrate support for the EV3 into an IDE. The ev3dev command-line tool lets you use the functionality of the ev3devcmd library on the command-line.
 
-# ev3dev cmdline program
+# ev3dev command-line program
 
-The ev3dev cmdline program uses the ev3devcmd library to make it possible to upload/start/download/delete/cleanup programs from the EV3 using a command shell on your PC.
+The ev3dev command-line program uses the ev3devcmd library to make it possible to upload/start/download/delete/cleanup programs from the EV3 using a command shell on your PC.
 
-The ev3dev cmdline programs support for each action of upload/start/download/delete a subcommand.
-To list all subcommands run:
+The ev3dev command-line programs support for each action of upload/start/download/delete a sub-command.
+To list all sub-commands run:
 
     $ ev3dev --help
     usage: ev3dev [-h] [-a ADDRESS] [-u USERNAME] [-p PASSWORD]
@@ -45,7 +45,7 @@ To list all subcommands run:
                             password used to login with ssh on EV3. Can also be
                             set with EV3PASSWORD environment variable.  
 
-To list help for a specific subcommand use the '--help' option after the subcommand. Eg.
+To list help for a specific sub-command use the '--help' option after the sub-command. Eg.
 
     $ ev3dev upload --help
     usage: ev3dev upload [-h] [-f] file
