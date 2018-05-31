@@ -10,6 +10,6 @@ This means that other IDE's can also use the ev3devcmd library to integrate EV3 
 
 This also means that instead of Thonny you can just use any editor with the ev3dev command line tool delivered by the ev3devcmd package. It delivers exactly the same functionality! However remember to use the ev3devcontext library in your EV3 program to enable the program itself to switch contexts.
 
-However an IDE can be more convenient sometimes. For example to run an EV3 program, using the on the PC which remotely steers the EV3 you have to inform the ev3devcontext library to switch to this mode. By default when running an EV3 program on the PC it would use the simulator. To make the ev3devcontext to switch mode to remotely steering you have to set the EV3REMOTE environment variable when running the program. You can do this easily as:
+However an IDE can be more convenient sometimes. For example to run an EV3 program, using the on the PC which remotely steers the EV3 you have to inform the ev3devcontext library to switch to this mode. By default when running an EV3 program on the PC it would use the simulator. To make the ev3devcontext to switch mode to remotely steering you have to set the EV3MODE environment variable when running the program. You can do this easily as:
 
     EV3MODE=remote  python3 ev3program.py
