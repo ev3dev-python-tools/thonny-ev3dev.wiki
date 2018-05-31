@@ -11,15 +11,10 @@ To allow programming the EV3 the same way in the above mentioned contexts the ev
 
 ## Usage 
 
-Thus instead of 
-
-        import ev3dev.ev3 as ev3` 
-
-you use
+Thus instead of using 'import ev3dev.ev3 as ev3' you use
 
         import ev3devcontext 
         ev3=ev3devcontext.getEV3API()
-
 
 ## Wrapped implementations
 
