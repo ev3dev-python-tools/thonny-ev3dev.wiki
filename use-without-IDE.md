@@ -18,6 +18,8 @@ To run an EV3 program, using the on the PC which remotely steers the EV3 you hav
 
 The thonny-ev3dev plugin automatically internally sets this environment variable when pressing the remote controlled run button, but doesn't set it when pressing the normal run button. 
 
+### on the command-line
+
 Run on PC on simulator:
 
     python3 ev3program.py
