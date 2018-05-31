@@ -1,3 +1,5 @@
+## Goal
+
 Normally when you program the EV3 using python you would install the python-ev3dev package which delivers you the  ev3dev library to program EV3 bricks.
 
 However to keep coding the EV3 simple we want to run the **same** program in the following contexts:
@@ -6,6 +8,8 @@ However to keep coding the EV3 simple we want to run the **same** program in the
   * on PC remotely steering the EV3
 
 To allow programming the EV3 the same way in the above mentioned contexts the ev3dev plugin uses the ev3devcontext library wrapper library. Thus using the the ev3devcontext then your EV3 program can run in different ways **without the need to change a single line of code!** 
+
+## Usage 
 
 Thus instead of 
 
@@ -17,7 +21,7 @@ you use
         ev3=ev3devcontext.getEV3API()
 
 
-## wrapped implementations
+## Wrapped implementations
 
 The ev3devcontext library wraps 
 * on Simulator:  **IN DEVELOPMENT**
