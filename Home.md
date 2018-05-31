@@ -51,7 +51,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 * the thonny-ev3dev plugin changes the "stop" action into an **universal stop command**. Meaning that independent of what context you EV3 program is running it does it best to stop everything running.  For example when doing a remote control run then the stop command stops the control program running on the PC. But it also does remote calls to the EV3 to stop the motors which could have been left running. So it always does it best to stop everything no matter the context.
 
-* sometimes the EV3 acts strange. The thonny-ev3dev plugin support a menu item "Tools > Soft reset the EV3" to do a quick soft reset. This may resolve the problem faster then rebooting the EV3 which takes around a minute.
+* sometimes the EV3 acts strange. The thonny-ev3dev plugin support a menu item "Tools > Soft reset the EV3" to do a quick **soft reset**. This may resolve the problem faster then rebooting the EV3 which takes around a minute.
  
 # Installation
 
