@@ -23,6 +23,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
       * on Simulator, **IN DEVELOPMENT**
       * on EV3, 
       * on PC remotely steering the EV3  
+
 * support for **logging** and easy retrieval of logs from ev3
 * the ev3dev plugin by default uses USB tethering but using a dialog lets you configure other ways to [connect with the EV3](Connect-with-EV3)
 * uses the [ev3devcmd library](ev3devcmd) which lets you **easily upload/start/download/delete/cleanup programs** on the EV3 using a press of a button within Thonny. 
