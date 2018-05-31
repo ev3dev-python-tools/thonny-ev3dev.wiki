@@ -4,6 +4,8 @@ The ev3devcmd package delivers
 
 The ev3devcmd library lets you integrate support for the EV3 into an IDE. The ev3dev command-line tool lets you use the functionality of the ev3devcmd library on the command-line.
 
+The ev3devcmd package depends on the  [python-ev3dev package](https://github.com/ev3dev/ev3dev-lang-python), the [paramiko package](https://github.com/paramiko/paramiko) and the [ev3devcontext package](ev3devcontext).
+
 # ev3dev command-line program
 
 The ev3dev command-line program uses the ev3devcmd library to make it possible to upload/start/download/delete/cleanup programs from the EV3 using a command shell on your PC.
