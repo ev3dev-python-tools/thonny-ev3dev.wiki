@@ -1,5 +1,5 @@
 The ev3devcmd package delivers 
-   * the **ev3devcmd library **delivering the commands {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
+   * the **ev3devcmd library** delivering the commands {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
    * the **ev3dev commandline tool** wrapping  the ev3devcmd library for easy access on the commandline
 
 The ev3devcmd library lets you integrate support for the EV3 into an IDE. The ev3dev commandline tool lets you use the functionality of the ev3devcmd library on the commandline.
