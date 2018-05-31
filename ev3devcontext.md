@@ -29,7 +29,7 @@ The ev3devcontext library wraps
 * on PC remotely steering the EV3: the RPyC library which makes a proxy-object on the PC of the ev3dev library on the EV3. RPyC makes use of object-proxying, a technique that employs python’s dynamic nature, to overcome the physical boundaries between processes and computers, so that remote objects can be manipulated as if they were local.
 
 The ev3devcontext library thus has the dependencies:
-* python-ev3dev package: delivers the ev3dev library to program EV3 bricks, and 
-* RPyC package: delivers the rpyc library which lets you remotely control an EV3 using the RPyC protocol. 
+* [python-ev3dev package](https://github.com/ev3dev/ev3dev-lang-python): delivers the ev3dev library to program EV3 bricks, and 
+* [rpyc package](https://github.com/tomerfiliba/rpyc): delivers the RPyC library which lets you remotely control an EV3 using the RPyC protocol. 
 Both dependencies are automatically installed as dependencies when installing the ev3devcontext package using pip. 
 
