@@ -13,7 +13,7 @@ in the Thonny options window in the EV3 tab (access via menu "Tools->Options") .
 
 All actions in the thonny-ev3dev plugin which need a connection will give you a nice error message what is possibly wrong when they fail to connect. Either you forgot to connect the EV3 or the address/credentials are setup wrong. 
 
-Note: when using bluetooth or wifi in a classroom then you need a separate address for each EV3, and students should handover the connection when handing over the EV3. This is more difficult to setup and to control in a classroom the usb tethering solution mentioned above.
+Note: when using bluetooth or wifi in a classroom then you need a separate address for each EV3, and students should handover the connection when handing over the EV3. This is more difficult to setup and to control in a classroom then the usb tethering solution mentioned above.
    
 ## Quickly setup USB tethering
 
