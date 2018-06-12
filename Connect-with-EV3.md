@@ -7,7 +7,9 @@ The thonny-ev3dev plugin assumes by default that you use [USB tethering](http://
 With same settings you can also use [bluetooth tethering](http://www.ev3dev.org/docs/tutorials/using-bluetooth-tethering/) mode, but we prefer USB tethering because that is easier to setup and use.
 
 However if you want to use a different connection with different ip address or credentials you can change this 
-in the Thonny option/preferences window in the EV3 tab. However it is wise to stick to the user 'robot', because the ev3dev's GUI shown on the EV3's screen, called brickman, by default looks for programs in that user's home folder.
+in the Thonny options window in the EV3 tab (access via menu "Tools->Options") . However it is wise to stick to the user 'robot', because the ev3dev's GUI shown on the EV3's screen, called brickman, by default looks for programs in that user's home folder.
+
+All actions in the thonny-ev3dev plugin which need a connection will give you a nice error message what is possibly wrong when they fail to connect. Either you forgot to connect the EV3 or your address or credentials are wrong. 
    
 ## Quickly setup USB tethering
 
