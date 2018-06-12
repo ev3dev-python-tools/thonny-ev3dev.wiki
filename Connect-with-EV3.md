@@ -6,7 +6,7 @@ The thonny-ev3dev plugin assumes by default that you use [USB tethering](http://
    
 With same settings you can also use [bluetooth tethering](http://www.ev3dev.org/docs/tutorials/using-bluetooth-tethering/) mode, but we prefer USB tethering because that is easier to setup and use. Easier because once you have it setup you just connect the usb cable and the connection works with the fixed ip=192.168.0.1. 
 
-USB tethering makes sharing the EV3 in a classroom setting, where you have multiple students with multiple computers, much easier. You can configure each computer the same to connect to fixed ip=192.168.0.1, and then the EV3 can connect to any computer and it just works. You could see the USB cable connection as the token which decide which computer/student gets its turn to program the EV3.  
+USB tethering also makes sharing the EV3 in a classroom setting, where you have multiple students with multiple computers, much easier. You can configure each computer the same to connect to fixed ip=192.168.0.1, and then the EV3 can connect to any computer and it just works. You could see the USB cable connection as the token which decide which computer/student gets its turn to program the EV3.  
 
 However if you want to use a different connection with different ip address or credentials you can change this 
 in the Thonny options window in the EV3 tab (access via menu "Tools->Options") . However it is wise to stick to the user 'robot', because the ev3dev's GUI shown on the EV3's screen, called brickman, by default looks for programs in that user's home folder.
