@@ -13,9 +13,9 @@ All actions in the thonny-ev3dev plugin which need a connection will give you a 
 
 ## Classroom setting
 
-In a classroom setting, where you have multiple students with multiple computers,  USB tethering makes the setup much easier. You just can configure each computer in the same way to connect to the fixed ip=192.168.0.1. Then the EV3 can connect to any computer and it just works. You could see the USB cable connection as the token which decide which computer/student gets its turn to program the EV3.  
+In a classroom setting, where you have multiple students with multiple computers,  USB tethering makes the setup much easier. You just can configure each computer in the same way to connect to the fixed ip=192.168.0.1. Then the EV3 can connect to any computer and it just works. You could see the USB cable connection as the token which decides which computer/student gets its turn to program the EV3.  
 
-Note: when using bluetooth or wifi in a classroom then you need a separate address for each EV3, and students should handover the connection when handing over the EV3. This is more difficult to setup and to control in a classroom then the usb tethering solution mentioned above.
+Note that when using bluetooth or wifi in a classroom then you need a separate address for each EV3, and students should hand over the connection when handing over the EV3. This is more difficult to setup and to control in a classroom then the usb tethering solution mentioned above.
    
 ## Quickly setup USB tethering
 
