@@ -25,7 +25,7 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
   * In the pop-up window, type om Search box: ev3devcontext
   * Click Search button 
   * Click Install button
-  * Note: also installs dependencies 'rpyc','python-ev3dev','python-ev3dev2'
+  * Note: also installs dependencies 'rpyc', 'python-ev3dev', and 'python-ev3dev2'
 
   
 * Within the Thonny IDE install the thonny-ev3dev plugin for easy programming the EV3 
@@ -33,7 +33,7 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
   * In the pop-up window, type om Search box: thonny-ev3dev
   * Click Search button – should find https://github.com/harcokuppens/thonny-ev3dev 
   * Click Install button
-  * Note: also installs dependencies 'thonny','ev3devcmd', and 'ev3devcmd' has as dependencies 'rpyc','paramiko','ev3devcontext'.
+  * Note: also installs dependencies 'thonny', and 'ev3devcmd'. The 'ev3devcmd' dependency again has as dependencies 'rpyc', 'paramiko', and 'ev3devcontext'.
 
 
 * Exit Thonny and start it again (plugins are loaded at startup)
