@@ -10,7 +10,14 @@ from time import sleep
 
 # get ev3dev library in current context
 import ev3devcontext
-ev3=ev3devcontext.importModule("ev3dev.ev3")
+
+## legacy: for ev3dev
+#ev3=ev3devcontext.importModule("ev3dev.ev3")
+#sound=ev3.Sound()
+
+# for ev3dev2
+mod_sound=ev3devcontext.importModule("ev3dev2.sound")
+sound=mod_sound.Sound()
 
 # get logger without times
 logger=ev3devcontext.getLogger(timing=False)
@@ -29,19 +36,19 @@ logger.info("info msg")
 logger.warn("warn msg")
 logger.error("error msg")
 
-# play beep sound 
-ev3.Sound.beep().wait()
+# play beep sound
+sound.beep()
 
 logger.debug("sleep")
 sleep(3)
 
 
-# print to screen, doesn't get logged 
+# print to screen, doesn't get logged
 print("starwars")
 
 logger.info("starwars song")
 
-ev3.Sound.tone([
+sound.tone([
     (392, 350, 100), (392, 350, 100), (392, 350, 100), (311.1, 250, 100),
     (466.2, 25, 100), (392, 350, 100), (311.1, 250, 100), (466.2, 25, 100),
     (392, 700, 100), (587.32, 350, 100), (587.32, 350, 100),
@@ -60,7 +67,7 @@ ev3.Sound.tone([
     (466.16, 25, 100), (440, 25, 100), (466.16, 50, 400), (311.13, 25, 200),
     (392, 350, 100), (311.13, 250, 100), (466.16, 25, 100),
     (392.00, 300, 150), (311.13, 250, 100), (466.16, 25, 100), (392, 700)
-    ]).wait()
+    ])
 ```
 
 # Showing how a single example program can be run in the 3 different ways on the EV3.
