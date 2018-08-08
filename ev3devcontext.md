@@ -36,4 +36,5 @@ Both dependencies are automatically installed as dependencies when installing th
 
 ### Technical note 
 
-The ev3devcontext library knows it must object-proxying for the ev3dev library when the environment variable EV3MODE is set to 'remote'. The thonny-ev3dev plugin does this automatically for you when you press the remote run button. You have to set the environment variable yourself if you want to do the same outside of Thonny, or you could you use the remote_start command of the ev3dev command-line tool. 
+When running an EV3 program not on the EV3 but on your pc the program is either run on the simulator or the program is remotely steering the EV3. The ev3devcontext library uses remote steering when the environment variable EV3MODE is set to 'remote' otherwise it assumes the program is using the simulator. 
+The thonny-ev3dev plugin does sets EV3MODE='remote' automatically for you when you press the remote run button. You have to set the environment variable yourself if you want to do the same outside of Thonny, or you could you use the remote_start command of the ev3dev command-line tool. 
