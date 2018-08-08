@@ -61,7 +61,7 @@ Run on PC remotely steering the EV3:
 
           or 
 
-    ev3dev steer -a 133.123.2.12 ev3program.py
+    ev3dev -a 133.123.2.12  steer ev3program.py
 
 
 
