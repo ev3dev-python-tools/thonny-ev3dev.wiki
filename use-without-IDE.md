@@ -14,7 +14,7 @@ However an IDE can be more convenient sometimes. For example it automatically sw
 
 ## Switch ev3devcontext mode on PC
 
-To run an EV3 program, using the on the PC which remotely steers the EV3 you have to inform the ev3devcontext library to switch to this mode. By default when running an EV3 program on the PC it would use the simulator. To make the ev3devcontext to switch mode to remotely steering you have to set the environment variable **EV3MODE=remote**  when running the program. 
+To run an EV3 program, using the on the PC which remotely steers the EV3 you have to inform the ev3devcontext library to switch to this mode. By default when running an EV3 program on the PC it would use the simulator. To make the ev3devcontext to switch mode to remotely steering you have to set the environment variable **EV3MODE=remote**  when running the program. The ev3devcontext library also needs to know the ip address of the EV3 which it fetches from the EV3IP environment variable. 
 
 The thonny-ev3dev plugin automatically internally sets this environment variable when pressing the remote control mode run button, but doesn't set it when pressing the normal run button. 
 
@@ -26,6 +26,6 @@ Run on PC on simulator:
 
 Run on PC remotely steering the EV3:
 
-    EV3MODE=remote  python3 ev3program.py
+    EV3MODE=remote EV3IP=192.168.0.1  python3 ev3program.py
 
 Note: when running the program on the EV3 it automatically detects this and the ev3devcontext library just uses the ev3dev library implementation.
