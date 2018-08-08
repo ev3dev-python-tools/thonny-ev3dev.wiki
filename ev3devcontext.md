@@ -34,4 +34,6 @@ The ev3devcontext library thus has the dependencies:
 * [rpyc package](https://github.com/tomerfiliba/rpyc): delivers the RPyC library which lets you remotely control an EV3 using the RPyC protocol. 
 Both dependencies are automatically installed as dependencies when installing the ev3devcontext package using pip. 
 
+### Technical note 
+
 The ev3devcontext library knows it must object-proxying for the ev3dev library when the environment variable EV3MODE is set to 'remote'. The thonny-ev3dev plugin does this automatically for you when you press the remote run button. You have to set the environment variable yourself if you want to do the same outside of Thonny, or you could you use the remote_start command of the ev3dev command-line tool. 
