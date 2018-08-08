@@ -35,13 +35,17 @@ The ev3devcontext library thus has the dependencies:
 Both dependencies are automatically installed as dependencies when installing the ev3devcontext package using pip. 
 
 
-## Switch ev3devcontext mode on PC to remote steering
+## How ev3devcontext mode switching works 
 
-To run an EV3 program, using the on the PC which remotely steers the EV3 you have to inform the ev3devcontext library to switch to this mode. By default when running an EV3 program on the PC it would use the simulator. To make the ev3devcontext to switch mode to remotely steering you have to set the environment variable **EV3MODE=remote**  when running the program. The ev3devcontext library also needs to know the ip address of the EV3 which it fetches from the **EV3IP** environment variable. 
+When running the program on the EV3 it automatically detects this and the ev3devcontext library then always just uses the ev3dev library implementation.
+
+When running an EV3 program on your pc the program is either run on the simulator or the program is remotely steering the EV3. The ev3devcontext library uses remote steering when the environment variable EV3MODE is set to 'remote' otherwise it assumes the program is using the simulator. When using remote steering the ev3devcontext library also needs to know the ip address of the EV3 which it fetches from the **EV3IP** environment variable. 
 
 The thonny-ev3dev plugin automatically internally sets these environment variables when pressing the remote control mode run button, but doesn't set it when pressing the normal run button. 
 
-### on the command-line
+The ev3dev command-line tool gives you a 'steer' commando with which you can easily start a program in remote steering mode. The command-line tool set the environment variables for you.
+
+### on the PC's command-line
 
 Run on PC on simulator:
 
@@ -51,7 +55,13 @@ Run on PC remotely steering the EV3:
 
     EV3MODE=remote EV3IP=192.168.0.1  python3 ev3program.py
 
-Note: when running the program on the EV3 it automatically detects this and the ev3devcontext library just uses the ev3dev library implementation.
+          or 
+
+    ev3dev steer ev3program.py
+
+          or 
+
+    ev3dev steer -a 133.123.2.12 ev3program.py
 
 
 
