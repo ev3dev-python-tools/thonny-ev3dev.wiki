@@ -10,7 +10,7 @@ from time import sleep
 
 # get ev3dev library in current context
 import ev3devcontext
-ev3=ev3devcontext.getEV3API()
+ev3=ev3devcontext.importModule("ev3dev.ev3")
 
 # get logger without times
 logger=ev3devcontext.getLogger(timing=False)
