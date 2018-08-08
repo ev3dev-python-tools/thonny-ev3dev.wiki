@@ -3,7 +3,7 @@
 Normally when you program the EV3 using python you would install the python-ev3dev package which delivers you the  ev3dev library to program EV3 bricks.
 
 However to keep coding the EV3 simple we want to run the **same** program in the following contexts:
-  * on Simulator, 
+  * on Simulator on PC, 
   * on EV3, 
   * on PC remotely steering the EV3
 
@@ -24,7 +24,7 @@ When not using an IDE but running the programs from a command-line shell then al
 ## Wrapped implementations
 
 The ev3devcontext library wraps 
-* on Simulator:  **IN DEVELOPMENT**
+* on Simulator on PC:  **IN DEVELOPMENT**
 * on EV3:  the ev3dev library delivered by the python-ev3dev package
 * on PC remotely steering the EV3: the RPyC library which makes a proxy-object on the PC of the ev3dev library on the EV3. RPyC makes use of object-proxying, a technique that employs python’s dynamic nature, to overcome the physical boundaries between processes and computers, so that remote objects can be manipulated as if they were local. 
 
