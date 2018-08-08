@@ -15,25 +15,27 @@ To list all sub-commands run:
 
     $ ev3dev --help
     usage: ev3dev [-h] [-a ADDRESS] [-u USERNAME] [-p PASSWORD]
-                  {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
+                  {list,upload,download,delete,cleanup,start,steer,stop,softreset,install_additions}
                   ...
 
     commands to upload/start/download/delete/cleanup programs on the EV3
 
     positional arguments:
-      {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
-        list                list all files in home folder on EV3
-        upload              upload file to EV3
-        start               start file on EV3; must already be on EV3
-        download            download file from EV3
-        delete              delete a file in home folder on EV3
-        cleanup             delete all files in home folder on EV3
-        install_additions   install additions on the EV3 for thonny-ev3dev when
-                            just having installed a newly installed EV3dev image
-        softreset           soft reset of the EV3 (stop programs,rpyc started
-                            sound/motors,restart brickman and rpycd service)
+      {list,upload,download,delete,cleanup,start,steer,stop,softreset,install_additions}
+        list                list all files in homedir on EV3
+        upload              upload file to homedir on EV3
+        download            download file from homedir on EV3
+        delete              delete a file in homedir on EV3
+        cleanup             delete all files in homedir on EV3
+        start               run program on EV3; program must already be on EV3's
+                            homedir
+        steer               run program on PC remotely steering the EV3
         stop                stop all programs on the EV3 (also rpyc started
                             sound/motors)
+        softreset           soft reset the EV3 (stop programs,rpyc started
+                            sound/motors,restart brickman and rpycd service)
+        install_additions   install ev3dev additions on the EV3 when just having
+                            installed a newly installed ev3dev image
 
     optional arguments:
       -h, --help            show this help message and exit
@@ -45,7 +47,7 @@ To list all sub-commands run:
                             set with EV3USERNAME environment variable.
       -p PASSWORD, --password PASSWORD
                             password used to login with ssh on EV3. Can also be
-                            set with EV3PASSWORD environment variable.  
+                            set with EV3PASSWORD environment variable. 
 
 To list help for a specific sub-command use the '--help' option after the sub-command. Eg.
 
@@ -53,8 +55,9 @@ To list help for a specific sub-command use the '--help' option after the sub-co
     usage: ev3dev upload [-h] [-f] file
 
     positional arguments:
-      file
+      file         source path on pc; destination path on EV3 is
+                   /home/USERNAME/basename(file)
 
     optional arguments:
       -h, --help   show this help message and exit
-      -f, --force  overwrite file if already exist
+      -f, --force  overwrite file if already exist 
