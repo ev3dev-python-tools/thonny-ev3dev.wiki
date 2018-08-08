@@ -19,7 +19,9 @@ Thus instead of using 'import ev3dev.ev3 as ev3' you use
         import ev3devcontext
         ev3=ev3devcontext.importModule("ev3dev.ev3") 
 
-When not using an IDE but running the programs from a command-line shell then also read [switch ev3devcontext mode on pc](use-without-IDE#switch-ev3devcontext-mode-on-pc).
+When not using an IDE but running the programs from a command-line shell then also read 
+[how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
+[use without IDE](use-without-IDE).
 
 ## Wrapped implementations
 
