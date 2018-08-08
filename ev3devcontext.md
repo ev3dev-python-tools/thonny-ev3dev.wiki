@@ -28,11 +28,10 @@ The ev3devcontext library wraps
 * on EV3:  the ev3dev library delivered by the python-ev3dev package
 * on PC remotely steering the EV3: the RPyC library which makes a proxy-object on the PC of the ev3dev library on the EV3. RPyC makes use of object-proxying, a technique that employs python’s dynamic nature, to overcome the physical boundaries between processes and computers, so that remote objects can be manipulated as if they were local. 
 
-The ev3devcontext library knows it must object-proxying for the ev3dev library when the environment variable EV3MODE is set to 'remote'. The thonny-ev3dev plugin does this automatically for you when you press the remote run button. You have to set the environment variable yourself if you want to do the same outside of Thonny, or you could you use the remote_start command of the ev3dev command-line tool. 
 
 The ev3devcontext library thus has the dependencies:
 * [python-ev3dev package](https://github.com/ev3dev/ev3dev-lang-python): delivers the ev3dev library to program EV3 bricks, and 
 * [rpyc package](https://github.com/tomerfiliba/rpyc): delivers the RPyC library which lets you remotely control an EV3 using the RPyC protocol. 
 Both dependencies are automatically installed as dependencies when installing the ev3devcontext package using pip. 
 
-When running an EV3 python program on your pc the ev3devcontext library looks if the environment variable EV3MODE is  set to "remote". If so the ev3devcontext library  runs the program  
+The ev3devcontext library knows it must object-proxying for the ev3dev library when the environment variable EV3MODE is set to 'remote'. The thonny-ev3dev plugin does this automatically for you when you press the remote run button. You have to set the environment variable yourself if you want to do the same outside of Thonny, or you could you use the remote_start command of the ev3dev command-line tool. 
