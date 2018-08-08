@@ -127,3 +127,22 @@ On the Thonny's Shell panel we can follow the stdout(print) and stderr(log+error
     [INFO] starwars song
 
 The program is running on the PC, and the EV3 is really just a slave getting commands from its PC master so now and then.
+
+Outside of Thonny we can run the program steering the EV3 with  the ev3dev commandline tool as follows:
+
+   $ ev3dev steer starwars.py
+   start program
+   [CRITICAL] critical msg
+   ...
+
+When you interrupt the execution of the program with ^C (CONTROL-C) then the starwars song continues on running, because once started it will not stop if the remote connection is disconnected.
+We can force stopping the song by using the 'stop' command  which thoroughly stops everything running on the EV3: 
+
+   $ ev3dev stop
+   stop programs and motors/sound on EV3
+   kill programs running on EV3
+   stop motors on EV3
+   stop sound on EV3
+   set leds back to default of green
+   finished 
+
