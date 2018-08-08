@@ -19,6 +19,14 @@ Thus instead of using 'import ev3dev.ev3 as ev3' you use
         import ev3devcontext
         ev3=ev3devcontext.importModule("ev3dev.ev3") 
 
+or for ev3dev2
+
+        import ev3devcontext
+        motor=ev3devcontext.importModule("ev3dev2.motor") 
+
+        motorA = motor.LargeMotor(motor.OUTPUT_A)
+
+
 When not using an IDE but running the programs from a command-line shell then also read 
 [how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
 [use without IDE](use-without-IDE).
