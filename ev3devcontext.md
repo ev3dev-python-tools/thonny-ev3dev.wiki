@@ -53,9 +53,5 @@ Run on PC remotely steering the EV3:
 
 Note: when running the program on the EV3 it automatically detects this and the ev3devcontext library just uses the ev3dev library implementation.
 
-### Technical note 
 
-When running an EV3 program on your pc the program is either run on the simulator or the program is remotely steering the EV3. The ev3devcontext library uses remote steering when the environment variable EV3MODE is set to 'remote' otherwise it assumes the program is using the simulator. 
-The thonny-ev3dev plugin sets EV3MODE='remote' automatically for you when you press the remote run button. It also sets the environment variable EV3IP to the ip adress of the EV3.  You have to set these two environment variables yourself if you want to do the same outside of Thonny, or you could you use the 'steer' command of the ev3dev command-line tool. 
 
-For an example see [switch ev3devcontext mode on pc](use-without-IDE#switch-ev3devcontext-mode-on-pc).
