@@ -51,7 +51,7 @@ However ev3dev2 also has an auto module which imports everything at once as ev3d
 
 
 
-## ev3devcontext mode switching and configuration
+## Mode switching and configuration
 
 When running the program on the EV3 it automatically detects this and the ev3devcontext library then always just uses the ev3dev library implementation.
 
