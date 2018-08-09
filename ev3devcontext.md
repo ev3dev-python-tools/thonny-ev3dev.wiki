@@ -76,19 +76,14 @@ Both dependencies are automatically installed as dependencies when installing th
 
 When running the program on the EV3 it automatically detects this and the ev3devcontext library then always just uses the ev3dev library implementation.
 
-When running an EV3 program on your pc the program is either run on the simulator or the program is remotely steering the EV3. The ev3devcontext library uses remote steering when the environment variable EV3MODE is set to 'remote' otherwise it assumes the program is using the simulator. When using remote steering the ev3devcontext library also needs to know the ip address of the EV3 which it fetches from the **EV3IP** environment variable. 
+When running an EV3 program on your pc the program is either run on the simulator or the program is remotely steering the EV3. The ev3devcontext library uses remote steering when the environment variable **EV3MODE** is set to 'remote' otherwise it assumes the program is using the simulator. When using remote steering the ev3devcontext library also needs to know the ip address of the EV3 which it fetches from the **EV3IP** environment variable. 
 
 The thonny-ev3dev plugin automatically internally sets these environment variables when pressing the remote control mode run button, but doesn't set it when pressing the normal run button. 
 
 The ev3dev command-line tool gives you a 'steer' commando with which you can easily start a program in remote steering mode. The command-line tool set the environment variables for you.
 
-### on the PC's command-line
+### Run on the PC's command-line remotely steering the EV3
 
-Run on PC on simulator:
-
-    python3 ev3program.py
-
-Run on PC remotely steering the EV3:
 
     EV3MODE=remote EV3IP=192.168.0.1  python3 ev3program.py
 
