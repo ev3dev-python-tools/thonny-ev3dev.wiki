@@ -7,7 +7,7 @@ However to keep coding the EV3 simple we want to run the **same** program in the
   * on EV3, 
   * on PC remotely steering the EV3
 
-To allow programming the EV3 the same way in the above mentioned contexts the thonny-ev3dev plugin uses the ev3devcontext library to automatically switch the implementation for its current context. 
+To allow programming the EV3 the same way in the above mentioned contexts the thonny-ev3dev plugin uses the ev3devcontext library to automatically switch the ev3dev implementation for its current context. 
 Thus we can state:
 
 > using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
