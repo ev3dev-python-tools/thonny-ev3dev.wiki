@@ -13,11 +13,11 @@ import ev3devcontext
 
 ## legacy: for ev3dev
 #ev3=ev3devcontext.importModule("ev3dev.ev3")
-#sound=ev3.Sound()
+#mySound=ev3.Sound()
 
 # for ev3dev2
-mod_sound=ev3devcontext.importModule("ev3dev2.sound")
-sound=mod_sound.Sound()
+sound=ev3devcontext.importModule("ev3dev2.sound")
+mySound=sound.Sound()
 
 # get logger without times
 logger=ev3devcontext.getLogger(timing=False)
@@ -37,7 +37,7 @@ logger.warn("warn msg")
 logger.error("error msg")
 
 # play beep sound
-sound.beep()
+mySound.beep()
 
 logger.debug("sleep")
 sleep(3)
@@ -48,7 +48,7 @@ print("starwars")
 
 logger.info("starwars song")
 
-sound.tone([
+mySound.tone([
     (392, 350, 100), (392, 350, 100), (392, 350, 100), (311.1, 250, 100),
     (466.2, 25, 100), (392, 350, 100), (311.1, 250, 100), (466.2, 25, 100),
     (392, 700, 100), (587.32, 350, 100), (587.32, 350, 100),
