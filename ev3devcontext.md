@@ -38,6 +38,15 @@ or for ev3dev2
         touch1 = legosensors.TouchSensor(sensor.INPUT_1)
         
 Note that the difference is that ev3dev immediately imports everything whereas in ev3dev2 you can import only pieces of ev3dev2 library. When importing less your program will start faster and requires less memory.
+However ev3dev2 also has an auto module which imports everything at once as ev3dev does. So if you don't care about faster starting or requiring less memory you could as well do:
+
+        from ev3devcontext import importModule
+
+        ev3=importModule("ev3dev2.auto") 
+
+        mySound = ev3.Sound()  
+        motorA = ev3.LargeMotor(ev3.OUTPUT_A)
+        touch1 = ev3.TouchSensor(ev3.INPUT_1)
 
 When not using an IDE but running the programs from a command-line shell then also read 
 [how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
