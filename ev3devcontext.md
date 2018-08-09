@@ -12,14 +12,6 @@ Thus we can state:
 
 > using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
 
-## Context configuration
-
-The thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into the Thonny IDE using nice buttons, menus and magic commands. The Thonny IDE automatically sets the right configuration for the ev3devcontext library for each running context.
-
-When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each context yourself. For details read 
-[how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
-[use without IDE](use-without-IDE).
-
 
 ## Usage 
 
@@ -81,6 +73,12 @@ When running an EV3 program on your pc the program is either run on the simulato
 The thonny-ev3dev plugin automatically internally sets these environment variables when pressing the remote control mode run button, but doesn't set it when pressing the normal run button. 
 
 The ev3dev command-line tool gives you a 'steer' commando with which you can easily start a program in remote steering mode. The command-line tool set the environment variables for you.
+
+## Context configuration
+
+The thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into the Thonny IDE using nice buttons, menus and magic commands. The Thonny IDE automatically sets the right configuration for the ev3devcontext library for each running context.
+
+When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each context yourself. 
 
 ### Run on the PC's command-line remotely steering the EV3
 
