@@ -64,7 +64,7 @@ When not using an IDE, such as Thonny, but you are running the programs from a c
 The ev3dev command-line tool gives you a 'steer' commando with which you can easily start a program in remote steering mode. The command-line tool set the environment variables for you.
 
 
-### Run on the PC's command-line remotely steering the EV3
+### Remotely steering the EV3 via the PC's command-line 
 
 
     EV3MODE=remote EV3IP=192.168.0.1  python3 ev3program.py
