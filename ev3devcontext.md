@@ -72,7 +72,7 @@ The ev3devcontext library thus has the dependencies:
 Both dependencies are automatically installed as dependencies when installing the ev3devcontext package using pip. 
 
 
-## How ev3devcontext mode switching works 
+## ev3devcontext mode switching and configuration
 
 When running the program on the EV3 it automatically detects this and the ev3devcontext library then always just uses the ev3dev library implementation.
 
