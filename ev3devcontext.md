@@ -12,6 +12,8 @@ Thus we can state:
 
 > using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
 
+## Context configuration
+
 The thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into the Thonny IDE using nice buttons, menus and magic commands. The Thonny IDE automatically sets the right configuration for the ev3devcontext library for each running context.
 
 When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each context yourself. For details read 
