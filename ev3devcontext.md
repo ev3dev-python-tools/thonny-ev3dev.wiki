@@ -12,9 +12,15 @@ Thus we can state:
 
 > using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
 
+
+When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also read 
+[how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
+[use without IDE](use-without-IDE).
+
+
 ## Usage 
 
-Thus instead of using 'import ev3dev.ev3 as ev3' you use
+Instead of using 'import ev3dev.ev3 as ev3' you use
 
         from ev3devcontext import importModule
 
@@ -48,9 +54,6 @@ However ev3dev2 also has an auto module which imports everything at once as ev3d
         motorA = ev3.LargeMotor(ev3.OUTPUT_A)
         touch1 = ev3.TouchSensor(ev3.INPUT_1)
 
-When not using an IDE but running the programs from a command-line shell then also read 
-[how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
-[use without IDE](use-without-IDE).
 
 ## Wrapped implementations
 
