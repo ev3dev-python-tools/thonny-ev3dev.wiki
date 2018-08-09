@@ -13,7 +13,7 @@ Thus we can state:
 > using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
 
 The Thonny IDE automatically sets the right configuration for the ev3devcontext library for each running context.
-When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each context yourself. For more info read 
+When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each context yourself. For details read 
 [how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
 [use without IDE](use-without-IDE).
 
