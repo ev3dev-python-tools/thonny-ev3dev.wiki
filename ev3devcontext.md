@@ -61,15 +61,17 @@ The thonny-ev3dev plugin just integrates the functionality of the ev3devcmd libr
 
 When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each mode yourself. 
 
-The ev3dev command-line tool gives you a 'steer' commando with which you can easily start a program in remote steering mode. The command-line tool set the environment variables for you.
 
 
 ### Remotely steering the EV3 via the PC's command-line 
 
+You can set the environment variables yourself:
 
     EV3MODE=remote EV3IP=192.168.0.1  python3 ev3program.py
 
-          or 
+
+The ev3dev command-line tool gives you a 'steer' commando with which you can easily start a program in remote steering mode. The command-line tool set the environment variables for you.
+
 
     ev3dev steer ev3program.py
 
