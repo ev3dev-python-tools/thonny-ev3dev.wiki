@@ -8,7 +8,7 @@ The thonny-ev3dev plugin just integrates the  functionality of the ev3devcmd lib
 
 This means that other IDE's can also use the ev3devcmd library to integrate EV3 support into them.
 
-This also means that instead of Thonny you can just use any editor with the ev3dev command line tool delivered by the ev3devcmd package. It delivers exactly the same functionality! However remember to use the ev3devcontext library in your EV3 program to enable the program itself to switch contexts. For more info see [how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works).
+This also means that instead of Thonny you can just use any editor with the ev3dev command line tool delivered by the ev3devcmd package. It delivers exactly the same functionality! However remember to use the ev3devcontext library in your EV3 program to enable the program itself to switch contexts. For more info see [ev3devcontext mode switching and configuration](ev3devcontext#mode-switching-and-configuration).
 
 However an IDE can be more convenient sometimes. For example it automatically switches running mode for you by just pressing the right button.
 
