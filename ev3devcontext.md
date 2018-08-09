@@ -59,7 +59,7 @@ When running an EV3 program on your pc the program is either run on the simulato
 
 The thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into the Thonny IDE using nice buttons, menus and magic commands. The Thonny IDE automatically internally sets these environment variables when pressing the remote control mode run button, but doesn't set it when pressing the normal run button. 
 
-When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each mode yourself.  For more info see [Use without IDE](Use-without-IDE).
+When not using an IDE, such as Thonny, but you are running the programs from a command-line shell then also need to setup the right configuration for each mode yourself.  For more info see [Use without IDE]().
 
 
 
