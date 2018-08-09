@@ -16,8 +16,8 @@ Thus we can state:
 
 Thus instead of using 'import ev3dev.ev3 as ev3' you use
 
-        import ev3devcontext
-        ev3=ev3devcontext.importModule("ev3dev.ev3") 
+        from ev3devcontext import importModule
+        ev3=importModule("ev3dev.ev3") 
 
         mySound = ev3.Sound()  
         motorA = ev3.LargeMotor(ev3.OUTPUT_A)
@@ -25,11 +25,11 @@ Thus instead of using 'import ev3dev.ev3 as ev3' you use
 
 or for ev3dev2
 
-        import ev3devcontext
-        motor=ev3devcontext.importModule("ev3dev2.motor")        
-        sensor=ev3devcontext.importModule("ev3dev2.sensor") 
-        legosensors=ev3devcontext.importModule("ev3dev2.sensor.lego") 
-        sound=ev3devcontext.importModule("ev3dev2.sound") 
+        from ev3devcontext import importModule
+        motor=importModule("ev3dev2.motor")        
+        sensor=importModule("ev3dev2.sensor") 
+        legosensors=importModule("ev3dev2.sensor.lego") 
+        sound=importModule("ev3dev2.sound") 
 
         mySound = sound.Sound()  
         motorA = motor.LargeMotor(motor.OUTPUT_A)
