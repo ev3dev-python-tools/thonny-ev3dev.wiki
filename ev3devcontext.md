@@ -23,9 +23,11 @@ or for ev3dev2
 
         import ev3devcontext
         motor=ev3devcontext.importModule("ev3dev2.motor") 
+        sound=ev3devcontext.importModule("ev3dev2.sound") 
 
         motorA = motor.LargeMotor(motor.OUTPUT_A)
-
+        sound = sound.Sound()
+        
 
 When not using an IDE but running the programs from a command-line shell then also read 
 [how ev3devcontext mode switching works](ev3devcontext#how-ev3devcontext-mode-switching-works) and 
