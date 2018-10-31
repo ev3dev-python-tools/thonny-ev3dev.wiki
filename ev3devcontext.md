@@ -38,7 +38,7 @@ or for ev3dev2
         motorA = motor.LargeMotor(motor.OUTPUT_A)
         touch1 = legosensors.TouchSensor(sensor.INPUT_1)
         
-Note that the difference is that ev3dev immediately imports everything whereas in ev3dev2 you can import only pieces of ev3dev2 library. When importing less your program will start faster and requires less memory.
+Note that the difference is that ev3dev immediately imports everything whereas in ev3dev2 you can also import only pieces of ev3dev2 library. When importing less your program will start faster and requires less memory.
 However ev3dev2 also has an auto module which imports everything at once as ev3dev does. So if you don't care about faster starting or requiring less memory you could as well do:
 
         from ev3devcontext import importModule
