@@ -49,7 +49,19 @@ However ev3dev2 also has an auto module which imports everything at once as ev3d
         motorA = ev3.LargeMotor(ev3.OUTPUT_A)
         touch1 = ev3.TouchSensor(ev3.INPUT_1)
 
+## Trick to preserve tab-completion in IDE
 
+When importing ev3dev modules with the importModule function then most IDE's cannot determine what's inside the module at compile time and therefore tab-completion of names won't work anymore. However if with a trick we can get tab-completion back: 
+
+         # standard import
+         import ev3dev2.auto as ev3
+
+         # overrule with ev3devcontext import which IDE doesn't understand                  
+         if True:                                                                          
+             from ev3devcontext import importModule                                       
+             ev3 = importModule("ev3dev2.auto") 
+
+The IDE sees the conventional import and is unable to incorporate the changes to the 'ev3' identifier in the if condition causing the IDE to think that the identifier 'ev3' is still the result of the standard import causing tab-completion to still work.
 
 ## Mode switching and configuration
 
