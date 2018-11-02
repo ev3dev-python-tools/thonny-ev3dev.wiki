@@ -4,8 +4,8 @@ Normally when you program the EV3 using python you would install the python-ev3d
 
 However to keep coding the EV3 simple we want to run the **same** program in the following contexts: 
   * on the EV3 
-  * on the PC using a Simulator 
   * on the PC remotely steering the EV3
+  * on the PC using a Simulator   
 
 To allow programming the EV3 the same way in the above mentioned contexts the thonny-ev3dev plugin uses the ev3devcontext library to automatically switch the ev3dev implementation for its current context. 
 Thus we can state:
