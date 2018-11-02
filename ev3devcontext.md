@@ -61,6 +61,10 @@ When importing ev3dev modules with the importModule function then most IDE's can
              from ev3devcontext import importModule                                       
              ev3 = importModule("ev3dev2.auto") 
 
+         mySound = ev3.Sound()  
+         motorA = ev3.LargeMotor(ev3.OUTPUT_A)
+         touch1 = ev3.TouchSensor(ev3.INPUT_1)
+
 The IDE sees the conventional import and is unable to incorporate the changes to the 'ev3' identifier in the if condition causing the IDE to think that the identifier 'ev3' is still the result of the standard import causing tab-completion to still work.
 
 ## Mode switching and configuration
