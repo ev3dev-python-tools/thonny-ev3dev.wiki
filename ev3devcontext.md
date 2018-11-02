@@ -56,7 +56,7 @@ When importing ev3dev modules with the importModule function then most IDE's can
          # standard import
          import ev3dev2.auto as ev3
 
-         # overrule with ev3devcontext import which IDE doesn't understand                  
+         # overrule with ev3devcontext import which IDE doesn't incorporate                  
          if True:                                                                          
              from ev3devcontext import importModule                                       
              ev3 = importModule("ev3dev2.auto") 
