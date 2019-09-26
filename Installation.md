@@ -3,6 +3,8 @@
 Since this plugin is developed we saw new improvements on both the Ev3dev operating system as the Thonny IDE.
 This plugin is NOT compatible with the new Thonny IDE version 3 but still needs version 2. To get a good working system install the specific versions of the Ev3dev operating system and Thonny IDE mentioned below in the installation instructions. 
 
+The ev3devcontext package has as dependency the rpyc package. There is a newer rpyc version 4, but the rpyc version must have major version 3, because the ev3dev OS has the rpyc server with major version 3. The ev3devcontext package is configured such that it only installs its dependent rpyc package with an version <4.0.0.  The pip installation manager will then automatically install the latest rpyc version with major version 3.
+
 In the future I will try to improve the plugin so that it works with newer versions and also with eclipse and Intellij Idea IDEs.
 
 ## Install Ev3dev operating system on sdcard
@@ -34,7 +36,7 @@ https://github.com/thonny/thonny/releases/tag/v2.1.22. Note: that version 3 is n
   * Click Search button 
   * Click Install button
   * Note: also installs dependencies 'rpyc', 'python-ev3dev', and 'python-ev3dev2'.
-  * Note: There is a newer rpyc version 4, but the rpyc version must have major version 3, because the ev3dev OS has the rpyc server with major version 3. The ev3devcontext package is configured such that it only installs its dependent rpyc package with an version <4.0.0 .
+
 
   
 * Within the Thonny IDE install the thonny-ev3dev plugin for easy programming the EV3 
