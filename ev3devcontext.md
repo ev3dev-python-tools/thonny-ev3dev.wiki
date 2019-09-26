@@ -1,3 +1,5 @@
+Using the ev3devcontext library your EV3 program can run in different contexts **without the need to change a single line of code!** 
+
 ## Goal
 
 Normally when you program the EV3 using python you would install the python-ev3dev package which delivers you the  ev3dev library to program EV3 bricks.
