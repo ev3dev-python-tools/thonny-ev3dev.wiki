@@ -18,7 +18,8 @@ See the demo video at the website http://thonny.org/ which explains Thonny nicel
 The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3. 
 
 
-* Download and install the Thonny IDE from http://thonny.org/ (see top of main page)
+* Download and install the Thonny IDE version 2.1.22 from 
+https://github.com/thonny/thonny/releases/tag/v2.1.22. Note: that version 3 is not  yet supported by this plugin.
 * Start the Thonny IDE
 * Within the Thonny IDE install ev3devcontext package
   * Tools > Manage packages
