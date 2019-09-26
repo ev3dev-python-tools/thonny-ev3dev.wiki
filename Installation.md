@@ -3,7 +3,7 @@
 Since this plugin is developed we saw new improvements on both the Ev3dev operating system as the Thonny IDE.
 This plugin is NOT compatible with the new Thonny IDE version 3 but still needs version 2. To get a good working system install the specific versions of the Ev3dev operating system and Thonny IDE mentioned below in the installation instructions. 
 
-In the future I will try to improve the plugin so that it works with newer versions.
+In the future I will try to improve the plugin so that it works with newer versions and also with eclipse and Intellij Idea IDEs.
 
 ## Install Ev3dev operating system on sdcard
 
