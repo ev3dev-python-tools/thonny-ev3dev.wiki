@@ -3,9 +3,9 @@
 Since this plugin is developed we saw new improvements on both the Ev3dev operating system as the Thonny IDE.
 This plugin is NOT compatible with the new Thonny IDE version 3 but still needs version 2. To get a good working system install the specific versions of the Ev3dev operating system and Thonny IDE mentioned below in the installation instructions. 
 
-The ev3devcontext package has as dependency the rpyc package. There is a newer rpyc version 4, but the rpyc version must have major version 3, because the ev3dev OS has the rpyc server with major version 3. The ev3devcontext package is configured such that it only installs its dependent rpyc package with an version <4.0.0.  The pip installation manager will then automatically install the latest rpyc version with major version 3.
+The ev3devcontext package has as dependency on the rpyc package with major version 4. It works with the latest python versions. (python 3.7.x when writing this text)
 
-In the future I will try to improve the plugin so that it works with newer versions and also with eclipse and Intellij Idea IDEs.
+In the future I will try to improve the plugin so that it works with the eclipse and Intellij Idea IDEs.
 
 ## Install Ev3dev operating system on sdcard
 
@@ -14,7 +14,7 @@ The thonny-ev3dev plugin requires an alternative operating system from a microSD
 
 The thonny-ev3dev plugin requires a pretty new version called 'stretch' of the ev3dev operating system:
 
-1. download [image here](https://oss.jfrog.org/list/oss-snapshot-local/org/ev3dev/brickstrap/2018-08-06/snapshot-ev3dev-stretch-ev3-generic-2018-08-06.img.xz)
+1. download [image here](https://github.com/ev3dev/ev3dev/releases/download/ev3dev-stretch-2019-03-03/ev3dev-stretch-ev3-generic-2019-03-03.zip)
 
 2. install the ev3dev image on the microSD card as described here: http://www.ev3dev.org/docs/getting-started/
 
