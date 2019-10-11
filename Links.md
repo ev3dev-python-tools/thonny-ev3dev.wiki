@@ -18,7 +18,7 @@ github project for both ev3dev(older versions) and ev3dev2 (newer versions)   ht
 
 ## ev3dev  
 * ev3dev package on pypi https://pypi.org/project/python-ev3dev/
-* latest version: 1.2.0  at juli 19, 2018
+* latest and final version: 1.2.0  at juli 19, 2018
 * documentation https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/ev3dev-stretch-1.x/
 * API https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/ev3dev-stretch-1.x/spec.html
 * ev3dev documentation and api in pdf https://readthedocs.org/projects/python-ev3dev/downloads/pdf/ev3dev-stretch-1.x/
