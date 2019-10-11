@@ -20,6 +20,14 @@ The thonny-ev3dev plugin requires a pretty new version called 'stretch' of the e
 
 Note: thonny-ev3dev requires a least the stretch version of ev3dev because it uses the new brickrun utility to supply starting the program on the ev3 remotely from the Thonny IDE, which then executes in the exact same way on the EV3 as if it was started from the brickman GUI on the EV3 itself.  For details see the [ev3dev-stretch fundamentals page](http://docs.ev3dev.org/en/ev3dev-stretch/programming/fundamentals.html#running-programs). Also only since the stretch version of ev3dev does it [support outputting the stderr to a .err.log file](http://docs.ev3dev.org/en/ev3dev-stretch/programming/fundamentals.html#stderr). 
 
+## Configure Ev3dev operating system to use usb tethering mode
+
+
+Insert the microSD card into the EV3 brick, and start it.
+
+
+
+
 ## Install Thonny with ev3dev plugin
 
 Thonny is an Integrated Development Environment (IDE) for Python.  
