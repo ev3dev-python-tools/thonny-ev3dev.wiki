@@ -18,5 +18,6 @@ github project for both ev3dev(older versions) and ev3dev2 (newer versions)   ht
 
 ## ev3dev  
 * ev3dev package on pypi https://pypi.org/project/python-ev3dev/
+* ev3dev documentation and api in pdf https://readthedocs.org/projects/python-ev3dev/downloads/pdf/ev3dev-stretch-1.x/
 * ev3dev examples with documentation https://sites.google.com/site/ev3python/learn_ev3_python/
 * using ev3dev with rpyc https://sites.google.com/site/ev3python/learn_ev3_python/rpyc
