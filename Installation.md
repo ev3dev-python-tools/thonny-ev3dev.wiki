@@ -20,10 +20,26 @@ The thonny-ev3dev plugin requires a pretty new version called 'stretch' of the e
 
 Note: thonny-ev3dev requires a least the stretch version of ev3dev because it uses the new brickrun utility to supply starting the program on the ev3 remotely from the Thonny IDE, which then executes in the exact same way on the EV3 as if it was started from the brickman GUI on the EV3 itself.  For details see the [ev3dev-stretch fundamentals page](http://docs.ev3dev.org/en/ev3dev-stretch/programming/fundamentals.html#running-programs). Also only since the stretch version of ev3dev does it [support outputting the stderr to a .err.log file](http://docs.ev3dev.org/en/ev3dev-stretch/programming/fundamentals.html#stderr). 
 
-## Configure Ev3dev operating system to use usb tethering mode
+## Enable usb tethering mode on the EV3
 
+The thonny-ev3dev plugin assumes by default that you use USB tethering mode on the ev3 with the default ev3dev credentials to connect with usb cable to the ev3.
 
-Insert the microSD card into the EV3 brick, and start it.
+    ip=192.168.0.1
+    user=robot
+    password=maker
+
+To enable tethering on the EV3 brick do the following:
+
+* Insert the microSD card into the EV3 brick
+* Disconnect USB cable (if connected)
+* Start (or reboot) the EV3 brick
+* In the menu select:
+  * Wireless and Networks > Tethering > Gadget : click ‘enter/OK’ button to enable (if not yet enabled)
+  * Note: switching between enable / disable does not work without rebooting
+* Then EV3 setups a LAN where the EV3 has IP address 192.168.0.1 and the EV3 brick is also the router of this LAN
+* This IP address is shown on top of screen when not connected to notebook/PC via USB – it disappears when connected via USB
+
+For more details see [[Connect with EV3]].
 
 
 
