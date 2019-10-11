@@ -28,6 +28,8 @@ The thonny-ev3dev plugin assumes by default that you use USB tethering mode on t
     user=robot
     password=maker
 
+The reason for using usb tethering is the fixed ip=192.168.0.1. Once setup you can allows access the EV3 brick by just connect the usb cable and you can just connect using this ip address.
+
 To enable tethering on the EV3 brick do the following:
 
 * Insert the microSD card into the EV3 brick
