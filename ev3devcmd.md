@@ -4,6 +4,17 @@ The ev3devcmd package delivers
 
 The ev3devcmd library lets you integrate support for the EV3 into an IDE. The ev3dev command-line tool lets you use the functionality of the ev3devcmd library on the command-line.
 
+The ev3devcmd package plugin assumes by default that you use USB tethering mode on the ev3 with the default ev3dev credentials to connect with usb cable to the ev3:
+
+    ip=192.168.0.1
+    user=robot
+    password=maker
+
+The reason for using usb tethering is the fixed ip=192.168.0.1. Once setup you can allows access the EV3 brick by just connect the usb cable and you can just connect using this ip address.
+
+However you can also use a different ip,user and password  with ev3devcmd package if you have a different setup for the ev3 brick.
+
+
 The ev3devcmd package depends on the  [python-ev3dev](https://github.com/ev3dev/ev3dev-lang-python) package, the [paramiko](https://github.com/paramiko/paramiko) package and the [ev3devcontext](ev3devcontext) package.
 
 # ev3dev command-line program
