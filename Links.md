@@ -7,7 +7,7 @@ github project for both ev3dev(older versions) and ev3dev2 (newer versions)   ht
 * API  https://python-ev3dev.readthedocs.io/en/stable/spec.html <br> note: that in the black box in the right lower corner you can select the specific version of ev3dev2.
 * documentation and API in pdf  https://readthedocs.org/projects/python-ev3dev/downloads/pdf/stable/
 * ev3dev2 examples with documentation https://sites.google.com/site/ev3devpython/learn_ev3_python
-** (LEDS)[https://sites.google.com/site/ev3devpython/learn_ev3_python/leds]
+ * [LEDS](https://sites.google.com/site/ev3devpython/learn_ev3_python/leds)
 
 
 ## ev3dev  
