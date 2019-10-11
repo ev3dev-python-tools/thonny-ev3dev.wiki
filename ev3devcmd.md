@@ -10,7 +10,8 @@ The ev3devcmd package plugin assumes by default that you use USB tethering mode 
     user=robot
     password=maker
 
-The reason for using usb tethering is the fixed ip=192.168.0.1. Once setup you can allows access the EV3 brick by just connect the usb cable and you can just connect using this ip address.
+The reason for using usb tethering is the fixed ip=192.168.0.1. Once setup you can allows access the EV3 brick by just connect the usb cable and you can just connect using this ip address. For more details about usb tethering mode see [[Connect with EV3]].
+
 
 However you can also use a different ip,user and password  with ev3devcmd package if you have a different setup for the ev3 brick.
 
