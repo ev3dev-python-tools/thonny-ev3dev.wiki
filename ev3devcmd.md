@@ -23,6 +23,9 @@ The ev3devcmd package depends on the  [python-ev3dev](https://github.com/ev3dev/
 The ev3dev command-line program uses the ev3devcmd library to make it possible to upload/start/download/delete/cleanup programs from the EV3 using a command shell on your PC.
 
 The ev3dev command-line programs support for each action of upload/start/download/delete a sub-command.
+
+For the 'steer' command to work you must use the [[ev3devcontext]] library.
+
 To list all sub-commands run:
 
     $ ev3dev --help
@@ -73,3 +76,4 @@ To list help for a specific sub-command use the '--help' option after the sub-co
     optional arguments:
       -h, --help   show this help message and exit
       -f, --force  overwrite file if already exist 
+
