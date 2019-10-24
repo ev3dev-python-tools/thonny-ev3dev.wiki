@@ -1,7 +1,7 @@
 ## About versions
 
 Since this plugin is developed we saw new improvements on both the Ev3dev operating system as the Thonny IDE.
-This plugin is NOT compatible with the new Thonny IDE version 3 but still needs version 2. To get a good working system install the specific versions of the Ev3dev operating system and Thonny IDE mentioned below in the installation instructions. 
+This plugin is compatible with the Thonny IDE version 3 but still needs version 2. To get a good working system install the specific versions of the Ev3dev operating system and Thonny IDE mentioned below in the installation instructions. 
 
 The ev3devcontext package has as dependency on the rpyc package with major version 4. It works with the latest python versions. (python 3.7.x when writing this text)
 
