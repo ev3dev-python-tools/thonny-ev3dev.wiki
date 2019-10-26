@@ -1,5 +1,5 @@
-1. [Home](./Home)
-1. [Connect with EV3](./Connect-with-EV3)
+# [Home](./Home)
+# [Connect with EV3](./Connect-with-EV3)
 1. [Example](./Example)
 1. [Installation](./Installation)
 1. [Links](./Links)
