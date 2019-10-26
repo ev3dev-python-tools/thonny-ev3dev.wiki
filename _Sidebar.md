@@ -1,10 +1,10 @@
 
-    Home
-    Connect with EV3
-    ev3devcmd
-    ev3devcontext
-    Example
-    Installation
-    Links
-    Running EV3 programs
-    Use without IDE
+  * [Home](./Home)
+  * [Connect with EV3](./Connect-with-EV3)
+  * [Example](./Example)
+  * [Installation](./Installation)
+  * [Links](./Links)
+  * [Running EV3 programs](./Running-EV3-programs)
+  * [Use without IDE](./Use-without-IDE)
+  * [ev3devcmd](./ev3devcmd)
+  * [ev3devcontext](./ev3devcontext)
