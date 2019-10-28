@@ -1,5 +1,5 @@
 The basic functionality is delivered by the ev3devcmd and the ev3devcontext packages. 
-* the [ev3devcmd package](ev3devcmd.md)  delivers 
+* the [ev3devcmd package](ev3devcmd)  delivers 
    * the ev3devcmd library delivering the commands {list,upload,start,download,delete,cleanup,install_additions,softreset,stop}
    * the ev3dev command-line tool wrapping  the ev3devcmd library for easy access on the command-line
 * the [ev3devcontext package](ev3devcontext) delivers the ev3devcontext library which enables your EV3 program to run in different contexts without changing a line of code.
