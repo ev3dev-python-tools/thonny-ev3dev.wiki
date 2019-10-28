@@ -1,5 +1,5 @@
 
-# Example
+# Showing how a simple example program can be run in the 3 different ways on the EV3.
 
 Before we can run this example program we must install the 'ev3devlogging' library on the EV3. 
 
@@ -9,7 +9,7 @@ This can be done easily in two possible ways:
 * with the ev3dev command line tool:<br>&nbsp;&nbsp;&nbsp; 
 ev3dev install_logging
 
-## program
+## simple program: play starwars song
 
 ```python
 #!/usr/bin/env python3
@@ -58,11 +58,11 @@ mySound.tone([
 ])
 ```
 
-# Showing how a single example program can be run in the 3 different ways on the EV3.
+## Run in the 3 different ways on the EV3
 
 
 
-## On the EV3  
+### On the EV3  
 
 First upload the program with Thonny using the upload button.
 After uploading we will see "starwars.py" listed on the EV3 in the "File Browser".
@@ -97,7 +97,7 @@ The content of "starwars.py.err.log" is then:
 
 Where within brackets the current time when the log is done is printed.
   
-## On the Simulator
+### On the Simulator
 
 To start the program on the simulator is very easy:
 
@@ -105,6 +105,7 @@ To start the program on the simulator is very easy:
 * then just press "run" button with the "Run current script" popup if you hoover over it with the mouse.
 
 The behaviour of the robot is then simulated in the simulator. This is convenient to quickly test programs when you momentarily don't have access to an EV3.
+
 
 On the Thonny's Shell panel we can follow the stdout(print) and stderr(log+errors) output which the program produces when running:
 
@@ -115,7 +116,10 @@ On the Thonny's Shell panel we can follow the stdout(print) and stderr(log+error
     [...] starwars song
 
 
-## On the PC remotely steering the EV3  
+This simple example does not move the robot, but only outputs text and plays sounds. For a more nice demo program which moves the robot in the simulator see  the [Demo Rover program](DemoRover).
+
+
+### On the PC remotely steering the EV3  
 
 Before you can use this mode you first must install an rpyc server on the EV3. This can be easily done in two ways:
 

@@ -6,4 +6,3 @@
 ## [Running EV3 programs](./Running-EV3-programs)
 ## [Use without IDE](./Use-without-IDE)
 ## [ev3devcmd](./ev3devcmd)
-## [ev3devcontext](./ev3devcontext)

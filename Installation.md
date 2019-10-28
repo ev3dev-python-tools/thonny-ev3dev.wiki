@@ -1,11 +1,9 @@
 ## About versions
 
 Since this plugin is developed we saw new improvements on both the Ev3dev operating system as the Thonny IDE.
-This plugin is compatible with the Thonny IDE version 3 but still needs version 2. To get a good working system install the specific versions of the Ev3dev operating system and Thonny IDE mentioned below in the installation instructions. 
+This plugin is compatible with the Thonny IDE version 3. To get a good working system install the specific versions of the Ev3dev operating system and Thonny IDE mentioned below in the installation instructions. 
 
-The ev3devcontext package has as dependency on the rpyc package with major version 4. It works with the latest python versions. (python 3.7.x when writing this text)
-
-In the future I will try to improve the plugin so that it works with the eclipse and Intellij Idea IDEs.
+In the future I will try to improve the plugin so that it also works with the eclipse and Intellij Idea IDEs.
 
 ## Install Ev3dev operating system on sdcard
 
@@ -53,16 +51,17 @@ See the demo video at the website http://thonny.org/ which explains Thonny nicel
 The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3. 
 
 
-* Download and install the Thonny IDE version 2.1.22 from 
-https://github.com/thonny/thonny/releases/tag/v2.1.22. Note: that version 3 is not  yet supported by this plugin.
+* Download and install the Thonny IDE version 3.2.1 from 
+https://github.com/thonny/thonny/releases/tag/v3.2.1. <br>Note: that newer versions probably also work but aren't tested.
 * Start the Thonny IDE
-* Within the Thonny IDE install ev3devcontext package
+* Within the Thonny IDE install the ev3dev2simulator and ev3devrpyc packages
   * Tools > Manage packages
-  * In the pop-up window, type om Search box: ev3devcontext
+  * In the pop-up window, type in the Search box: ev3dev2simulator
   * Click Search button 
   * Click Install button
-  * Note: also installs dependencies 'rpyc', 'python-ev3dev', and 'python-ev3dev2'.
-
+  * In the pop-up window, type in the Search box: ev3devrpyc
+  * Click Search button 
+  * Click Install button
 
   
 * Within the Thonny IDE install the thonny-ev3dev plugin for easy programming the EV3 
@@ -70,39 +69,24 @@ https://github.com/thonny/thonny/releases/tag/v2.1.22. Note: that version 3 is n
   * In the pop-up window, type om Search box: thonny-ev3dev
   * Click Search button – should find https://github.com/harcokuppens/thonny-ev3dev 
   * Click Install button
-  * Note: also installs dependencies 'thonny', and 'ev3devcmd'. The 'ev3devcmd' dependency again has as dependencies 'rpyc', 'paramiko', and 'ev3devcontext'.
-
+.
 
 * Exit Thonny and start it again (plugins are loaded at startup)
 
 * Connect the Thonny IDE to the EV3 brick as described [here](Connect-with-EV3)
 
-* From within the Thonny IDE give the command to install the thonny-ev3dev plugin additions to the ev3dev sdcard 
+* From within the Thonny IDE give the command to install the ev3devlogging package on the EV3
 
-  * Tools > Install ev3dev additions to the ev3dev sdcard on the EV3 
+  * Device > Install ev3devlogging to the EV3 
  
 * You are now finished installing.
 
-## Epilogue 
+## Advanced installation: add rpyc server on EV3
 
-Why are the ev3dev additions needed?
-
-The thonny-ev3dev plugin makes it more easier to program the EV3, however to achieve this 
-some small additions to the ev3dev operating system are needed:
-* the thonny-ev3dev plugin supports write one program but run in 3 different ways by using the ev3devcontext library. This library needs to be installed on the EV3. 
-* the thonny-ev3dev plugin supports running an EV3 program from the pc over a connection remotely steering the EV3. However to supply this mode the ev3dev operating system must run a RPyC server. This service must be installed (rpyc-4.1.2) and configured to automatically run it on the EV3 when the EV3 is started.
-* the thonny-ev3dev plugin supports remotely starting an EV3 program on the EV3 from the Thonny IDE. To implement this the ev3dev operating system needs the brickmanrun program installed.
-
-Thus without installing the additions:
-* not working 
-  * remote control mode to run/debug program on pc but steering the EV3 remotely
-  * start command;  starts program on EV3 remotely from pc
-  * soft reset of the EV3 
-* still working using standard ev3dev library in code
-  * upload script to EV3
-  * fetch log file from EV3 
-  * cleanup EV3 
-
-
-Note that you can also install the ev3dev additions with the ev3dev command-line tool. The thonny-ev3dev plugin and the ev3dev command-line tool both use the ev3devcmd library to implement this functionality. The thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into Thonny using nice buttons, menus and magic commands. For details see the [use without IDE](use-without-IDE) page.
  
+Before you can use the rpyc steering mode you first must install an rpyc server on the EV3. This can be easily done in two ways:
+
+* with the Thonny IDE: <br>&nbsp;&nbsp;&nbsp;  select the menu item "Device > Install the rpyc server on the EV3." 
+* with the ev3dev command line tool:<br>&nbsp;&nbsp;&nbsp; 
+ev3dev install\_rpyc\_server
+

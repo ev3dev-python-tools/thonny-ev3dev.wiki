@@ -12,18 +12,24 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 ## Features thonny-ev3dev plugin
 * the thonny-ev3dev plugin just like Thonny aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
+
 * it allows you to run your EV3 program easily 
     
     * on the EV3 or 
     * on the PC in a simulator (default on PC)
-    * on the PC remotely steering the EV3 (need extra ev3devrpyc import)
-    
+  
   without the need to change a single line of code.
+
+* there is also an Special mode which needs special activation    
+    
+    * on the PC remotely steering the EV
+ 
+ <!--   
+  To activate this special mode you only need to do an extra import of ev3devrpyc at the beginning of your program to switch the behaviour of the program on the PC
+from simulated mode on the PC to steering mode on the PC.
+-->
   
-  Small note: to switch from simulated mode on the PC to steering mode on the PC you only need to do an extra import of ev3devrpyc to switch the behaviour of the program on the PC.
-  
-  Normally we would only use the simulator on the PC, however
-  the steering mode is can be useful for advanced debugging.
+  This mode can be useful in special cases where you need  advanced debugging on the EV3.
   
 * you can just use the standard ev3dev2 API in your programs:
 
@@ -53,7 +59,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
     ev3dev install\_rpyc\_server
 
  
-# Installation
+## Installation
 
 For installation of the thonny-ev3dev plugin follow the instruction at the wiki's [Installation](Installation) page.
 
