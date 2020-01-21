@@ -22,7 +22,7 @@ Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating sys
 
 * there is also an Special mode which needs special activation    
     
-    * on the PC remotely steering the EV
+    * on the PC remotely steering the EV3
  
  <!--   
   To activate this special mode you only need to do an extra import of ev3devrpyc at the beginning of your program to switch the behaviour of the program on the PC
@@ -49,7 +49,7 @@ from simulated mode on the PC to steering mode on the PC.
    * upload/start/stop/download/delete/cleanup programs on the EV3 using a command-line shell on your PC. 
    * use just any editor together with the ev3dev command-line tool. You don't really need Thonny! All functionality is provided in the [ev3devcmd](ev3devcmd) library. For details see the [use without IDE](use-without-IDE) page.
 
-* the thonny-ev3dev plugin changes the "stop" action into an **universal stop command**. Meaning that independent of what context you EV3 program is running it does it best to stop everything running.  For example when doing a remote control run then the stop command stops the control program running on the PC. But it also does remote rpyc calls to the EV3 to stop the motors which could have been left running. So it always does it best to stop everything no matter the context.
+
 
 * instead of running the program on the PC in a simulator, you can also run the program on the PC but instead of steering the robot in the simulator it is  remotely steering a real EV3. For that mode to work you only need to import the 'ev3devrpyc' module at the beginning of your python program before the ev3dev2 api is loaded. The 'ev3devrpyc' module loads a special importer which instead of loading the ev3dev modules from the simulator it proxies the ev3dev modules on a remote EV3. So when doing API calls to this proxied module all these calls are forwarded to the EV3.  
 * it most be noted that before you can use the 'ev3devrpyc' module you must install an rpyc server on the EV3. This can be easily done in two ways:
@@ -58,6 +58,8 @@ from simulated mode on the PC to steering mode on the PC.
     * with the ev3dev command line tool:<br>&nbsp;&nbsp;&nbsp; 
     ev3dev install\_rpyc\_server
 
+
+* the thonny-ev3dev plugin changes the behaviour of the "stop" button into an **universal stop command**. Meaning that independent of what context you EV3 program is running it does it best to stop everything running.  For example when remotely steering the EV3 then the stop button stops the remote control program running on the PC. But it also executes remote rpyc calls to the EV3 to stop the motors on the EV3 which could have been left running. So it always does it best to stop everything no matter the context.
  
 ## Installation
 

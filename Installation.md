@@ -44,7 +44,7 @@ For more details see [[Connect with EV3]].
 
 
 
-## Install Thonny with ev3dev plugin
+## Install Thonny with the ev3dev plugin
 
 Thonny is an Integrated Development Environment (IDE) for Python.  
 See the demo video at the website http://thonny.org/ which explains Thonny nicely.
@@ -54,23 +54,20 @@ The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3.
 * Download and install the Thonny IDE version 3.2.1 from 
 https://github.com/thonny/thonny/releases/tag/v3.2.1. <br>Note: that newer versions probably also work but aren't tested.
 * Start the Thonny IDE
-* Within the Thonny IDE install the ev3dev2simulator and ev3devrpyc packages
-  * Tools > Manage packages
-  * In the pop-up window, type in the Search box: ev3dev2simulator
-  * Click Search button 
-  * Click Install button
-  * In the pop-up window, type in the Search box: ev3devrpyc
-  * Click Search button 
-  * Click Install button
+* Within the Thonny IDE install the **thonny-ev3dev plugin** for easy programming the EV3 within Thonny: 
 
-  
-* Within the Thonny IDE install the thonny-ev3dev plugin for easy programming the EV3 
-  * Tools > Manage plug-ins <br>Notice: not Manage packages, we are now extending the IDE.
+  * Tools > Manage **plug-ins** <br>Notice: not "Manage packages", we are now extending the Thonny IDE with functionality.
   * In the pop-up window, type om Search box: thonny-ev3dev
   * Click Search button – should find https://github.com/harcokuppens/thonny-ev3dev 
   * Click Install button
-.
 
+* Within the Thonny IDE install the **ev3dev2simulator package** to install the simulated ev3dev2 API we use when running the python program on the PC using the ev3dev2simulator:
+
+  * Tools > Manage **packages** <br>Notice: not "Manage plugins", we are now extending the API we can use in our python programs.
+  * In the pop-up window, type in the Search box: ev3dev2simulator
+  * Click Search button 
+  * Click Install button
+.
 * Exit Thonny and start it again (plugins are loaded at startup)
 
 * Connect the Thonny IDE to the EV3 brick as described [here](Connect-with-EV3)
@@ -81,12 +78,39 @@ https://github.com/thonny/thonny/releases/tag/v3.2.1. <br>Note: that newer versi
  
 * You are now finished installing.
 
-## Advanced installation: add rpyc server on EV3
+## Advanced installation for rpyc steering mode or remote start/stop mode
 
- 
-Before you can use the rpyc steering mode you first must install an rpyc server on the EV3. This can be easily done in two ways:
+  
+Before you can use the rpyc steering mode you first must install a rpyc client package in Thonny and a rpyc server on the EV3. 
+
+Within the Thonny IDE install the ev3devrpyc package:
+
+  * Tools > Manage packages
+  * In the pop-up window, type in the Search box: ev3devrpyc
+  * Click Search button 
+  * Click Install button
+
+Installing a rpyc server on the EV3 can be easily done in two ways:
 
 * with the Thonny IDE: <br>&nbsp;&nbsp;&nbsp;  select the menu item "Device > Install the rpyc server on the EV3." 
 * with the ev3dev command line tool:<br>&nbsp;&nbsp;&nbsp; 
 ev3dev install\_rpyc\_server
 
+The remote start/stop mode uses both the ev3devcmd library's 'start' and 'stop' commands to start/stop programs remotely on the EV3 without using the buttons on the EV3. 
+
+The remote start/stop mode can also work without installing an rpyc server on the EV3. But in general it is advised to install an rpyc server on the EV3.
+The reason why is that the ev3devcmd library's 'stop' command can also work over the rpyc protocol, and then it works **MUCH** and **MUCH** **faster** then over the ssh protocol. The 'stop' command tries to use the 'rpyc' protocol, but when it fails communicating over that protocol it falls back the 'ssh' protocol which is available by default on the EV3. 
+
+Both modes work over the usb cable, but a bluetooth/wifi network connection can then be more convenient.  
+
+## Dependencies 
+
+The thonny-ev3dev plugin, the ev3dev2simulator and the other ev3dev packages have the following dependencies:
+
+* thonny-ev3dev: ['ev3devcmd==0.39','ev3dev2simulator']
+* ev3dev2simulator: ['ev3devlogging','arcade','pyobjc;sys.platform=="darwin"','pyyaml','pymunk']
+* ev3devcmd: ['ev3devlogging','paramiko==2.6.0','sftpclone==1.2.2','rpyc==4.1.2']
+* ev3devlogger: [ ]
+* ev3devrpyc: ['rpyc==4.1.2']
+
+Note: dependencies to modules in the python standard library are not listed.
