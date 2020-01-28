@@ -2,7 +2,7 @@
 
 The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO brick using the [Thonny Python IDE for beginners](http://thonny.org/). 
 
-[[thonny-ev3dev.png| Thonny-ev3dev plugin]]
+[[/images/thonny-ev3dev.png| Thonny-ev3dev plugin]]
 
 ## Features thonny-ev3dev plugin
 * the thonny-ev3dev plugin just like Thonny aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
