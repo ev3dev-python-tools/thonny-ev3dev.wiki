@@ -9,53 +9,51 @@ This can be done easily in two possible ways:
 * with the ev3dev command line tool:<br>&nbsp;&nbsp;&nbsp; 
 ev3dev install_logging
 
-## simple program: play starwars song
+## simple program: DemoRover.py which keeps rover within white box
 
 ```python
 #!/usr/bin/env python3
 
-print("start program")
-
-from time import sleep
-
-from ev3dev2 import sound
-mySound=sound.Sound()
-
-# import basic log function from logging library specially for ev3
+# imports
+#------------
+# import log function
 from ev3devlogging import timedlog as log
+# import ev3 API
+from ev3dev2 import auto as ev3
 
-# play beep sound
-mySound.beep()
+# initialize
+#------------
+# initialize color sensor 
+colorSensor = ev3.ColorSensor(ev3.INPUT_2)
+# initialize left and right motor as tank combo
+tankDrive = ev3.MoveTank(ev3.OUTPUT_A, ev3.OUTPUT_D)
 
-log("sleep")
-sleep(3)
+# initialize some constants
+SPEED_FORWARD = ev3.SpeedPercent(30)     # set speed to 30% of maximum speed
+SPEED_BACKWARD = ev3.SpeedPercent(-30)   # backward with same speed as forward
+SPEED_ZERO   = ev3.SpeedPercent(0)       # stop motor (speed is zero)
 
-# print to screen, doesn't get logged in file
-print("starwars")
+# main loop
+#-----------
+log("drive forward")
+tankDrive.on(SPEED_FORWARD, SPEED_FORWARD)
+while True:
+    color = colorSensor.color
+    if color == colorSensor.COLOR_BLACK: # hit black border line
+        print("border!")
+        log("detect black")
+        # immediately stop
+        log("stop")
+        tankDrive.stop()
+        # drive backwards for the duration of 1 second
+        log("drive backwards")
+        tankDrive.on_for_seconds(SPEED_BACKWARD, SPEED_BACKWARD, 1)
+        # rotate right for 1 second by only running the left motor forward (keep right motor off)
+        log("turn right")
+        tankDrive.on_for_seconds(SPEED_FORWARD, SPEED_ZERO, 1)
+        log("drive forward")
+        tankDrive.on(SPEED_FORWARD, SPEED_FORWARD)
 
-# print to log file, not shown on EV3 screen
-log("starwars song")
-
-mySound.tone([
-    (392, 350, 100), (392, 350, 100), (392, 350, 100), (311.1, 250, 100),
-    (466.2, 25, 100), (392, 350, 100), (311.1, 250, 100), (466.2, 25, 100),
-    (392, 700, 100), (587.32, 350, 100), (587.32, 350, 100),
-    (587.32, 350, 100), (622.26, 250, 100), (466.2, 25, 100),
-    (369.99, 350, 100), (311.1, 250, 100), (466.2, 25, 100), (392, 700, 100),
-    (784, 350, 100), (392, 250, 100), (392, 25, 100), (784, 350, 100),
-    (739.98, 250, 100), (698.46, 25, 100), (659.26, 25, 100),
-    (622.26, 25, 100), (659.26, 50, 400), (415.3, 25, 200), (554.36, 350, 100),
-    (523.25, 250, 100), (493.88, 25, 100), (466.16, 25, 100), (440, 25, 100),
-    (466.16, 50, 400), (311.13, 25, 200), (369.99, 350, 100),
-    (311.13, 250, 100), (392, 25, 100), (466.16, 350, 100), (392, 250, 100),
-    (466.16, 25, 100), (587.32, 700, 100), (784, 350, 100), (392, 250, 100),
-    (392, 25, 100), (784, 350, 100), (739.98, 250, 100), (698.46, 25, 100),
-    (659.26, 25, 100), (622.26, 25, 100), (659.26, 50, 400), (415.3, 25, 200),
-    (554.36, 350, 100), (523.25, 250, 100), (493.88, 25, 100),
-    (466.16, 25, 100), (440, 25, 100), (466.16, 50, 400), (311.13, 25, 200),
-    (392, 350, 100), (311.13, 250, 100), (466.16, 25, 100),
-    (392.00, 300, 150), (311.13, 250, 100), (466.16, 25, 100), (392, 700)
-])
 ```
 
 ## Run in the 3 different ways on the EV3
