@@ -3,13 +3,6 @@
 The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO brick using the [Thonny Python IDE for beginners](http://thonny.org/). 
 
 
-## Requires ev3dev operating system on sdcard
-
-The thonny-ev3dev plugin uses the [python ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) which requires an alternative operating system from a microSD card, called [ev3dev](http://www.ev3dev.org/), which makes it possible to run, a Debian Linux-based operating system. 
-
-Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating system runs from a microSD card and doesn’t ever touch the firmware installed on the EV3. To switch back, you just shut down and remove the microSD card - no flashing required.
-
-
 ## Features thonny-ev3dev plugin
 * the thonny-ev3dev plugin just like Thonny aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
 
@@ -60,6 +53,12 @@ from simulated mode on the PC to steering mode on the PC.
 
 
 * the thonny-ev3dev plugin changes the behaviour of the "stop" button into an **universal stop command**. Meaning that independent of what context you EV3 program is running it does it best to stop everything running.  For example when remotely steering the EV3 then the stop button stops the remote control program running on the PC. But it also executes remote rpyc calls to the EV3 to stop the motors on the EV3 which could have been left running. So it always does it best to stop everything no matter the context.
+ 
+## Requires ev3dev operating system on sdcard
+
+The thonny-ev3dev plugin uses the [python ev3dev library](https://github.com/ev3dev/ev3dev-lang-python) which requires an alternative operating system from a microSD card, called [ev3dev](http://www.ev3dev.org/), which makes it possible to run, a Debian Linux-based operating system. 
+
+Ev3dev is not firmware, but it’s more like dual-boot. The ev3dev operating system runs from a microSD card and doesn’t ever touch the firmware installed on the EV3. To switch back, you just shut down and remove the microSD card - no flashing required. 
  
 ## Installation
 
