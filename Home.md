@@ -6,11 +6,11 @@ The thonny-ev3dev plugin makes it easier to program the EV3 programmable LEGO br
 
 Thonny-ev3dev allows you to run your EV3 program easily 
     
-    * on the EV3 or 
-    * on the PC in a simulator (default on PC)
-    * on the PC remotely steering the EV3
+* on the EV3 or 
+* on the PC in a simulator (default on PC)
+* on the PC remotely steering the EV3
 
-The thonny-ev3dev plugin comes with an ev3dev simulator.
+The thonny-ev3dev plugin comes with an ev3dev simulator:
 
 [[/images/ev3dev2simulator.png| ev3dev2simulator]]
 
