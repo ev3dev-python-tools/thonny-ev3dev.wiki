@@ -1,5 +1,7 @@
 # Simulator example
 
+[[/images/ev3dev2simulator.png| ev3dev2simulator]
+
 In this page we give an example program which can both be run
 on the EV3 rover as on the simulator. 
 
