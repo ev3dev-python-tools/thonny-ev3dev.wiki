@@ -5,6 +5,8 @@
 In this page we give an example program which can both be run
 on the EV3 rover as on the simulator. 
 
+The running program can be seen in the following video: http://www.cs.ru.nl/lab/ev3dev2simulator.html .
+
 To run the program on the rover just upload the program
 to the rover, and run it via the menu on the EV3.
 
