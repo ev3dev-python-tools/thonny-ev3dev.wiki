@@ -58,7 +58,7 @@ https://github.com/thonny/thonny/releases/tag/v3.2.1. <br>Note: that newer versi
 
   * Tools > Manage **plug-ins** <br>Notice: not "Manage packages", we are now extending the Thonny IDE with functionality.
   * In the pop-up window, type om Search box: thonny-ev3dev
-  * Click Search button – should find https://github.com/harcokuppens/thonny-ev3dev 
+  * Click Search button – should find https://github.com/ev3dev-python-tools/thonny-ev3dev 
   * Click Install button
 
 * Within the Thonny IDE install the **ev3dev2simulator package** to install the simulated ev3dev2 API we use when running the python program on the PC using the ev3dev2simulator:
@@ -107,10 +107,10 @@ Both modes work over the usb cable, but a bluetooth/wifi network connection can 
 
 The thonny-ev3dev plugin, the ev3dev2simulator and the other ev3dev packages have the following dependencies:
 
-* thonny-ev3dev: ['ev3devcmd==0.39','ev3dev2simulator']
-* ev3dev2simulator: ['ev3devlogging','arcade','pyobjc;sys.platform=="darwin"','pyyaml','pymunk']
-* ev3devcmd: ['ev3devlogging','paramiko==2.6.0','sftpclone==1.2.2','rpyc==4.1.2']
-* ev3devlogger: [ ]
+* thonny-ev3dev: ['ev3devcmd==1.0.0','ev3dev2simulator']
+* ev3dev2simulator: ['ev3devlogging','arcade==2.1.3','pyobjc;sys.platform=="darwin"','pyyaml','pymunk']
+* ev3devcmd: ['ev3devlogging','paramiko==2.6.0','rpyc==4.1.2']
+* ev3devlogging: [ ]
 * ev3devrpyc: ['rpyc==4.1.2']
 
 Note: dependencies to modules in the python standard library are not listed.
