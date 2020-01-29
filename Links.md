@@ -1,4 +1,6 @@
-github project for both ev3dev(older versions) and ev3dev2 (newer versions)   https://github.com/ev3dev/ev3dev-lang-python/
+
+* Thonny IDE: http://thonny.org
+* github project for both ev3dev(older versions) and ev3dev2 (newer versions)   https://github.com/ev3dev/ev3dev-lang-python/
 
 
 ## ev3dev2
