@@ -3,7 +3,6 @@
 ## [Running EV3 programs](./Running-EV3-programs)
 ## [Run example in 3 ways](./Example)
 ## [Simulator example](./Simulator-example)
+## [Use without IDE](./Use-without-IDE)
 ## [Installation](./Installation)
 ## [Links](./Links)
-## [Use without IDE](./Use-without-IDE)
-## [ev3devcmd](./ev3devcmd)
