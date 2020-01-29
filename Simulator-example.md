@@ -17,7 +17,11 @@ To start the program on the simulator is very easy:
 
 The behaviour of the robot is then simulated in the simulator. This is convenient to quickly test programs when you momentarily don’t have access to an EV3.
 
-When the program is running we follow the stdout(print) and stderr(log+errors) output which the program produces on Thonny’s Shell panel.
+When the program is running we can see output in Thonny’s Shell panel in two different colors:
+* black text :  output we generate with the print() function. When running on the EV3 this is shown on the  EV3's screen. This output stream is called 'stdout', which means it is the standard or default output channel.
+* red text: output we generate with the log() function, or when an error occurs. When running on the EV3 this output is stored in the log file. After running the program on the EV3 we can retreive this log file, and analyse the execution of the program. However on the simulator we see this output immediately in red! This output stream
+is called 'stderr', which means it is an alternative channel for output besides the default output which we separates errors and logging from the normal output the program should give. 
+
 
 ## DemoRover.py : keeps rover within white box
 
