@@ -51,9 +51,9 @@ from simulated mode on the PC to steering mode on the PC.
 
 * the thonny-ev3dev plugin just integrates the functionality of the ev3devcmd library into Thonny using nice buttons, menus and magic commands. This allows you to **easily upload/start/download/delete/cleanup programs** on the EV3 using a press of a button within Thonny.
 
-* the [ev3dev command-line program](ev3devcmd), which also uses the ev3devcmd library, lets you 
+* the [ev3dev command-line program](https://github.com/ev3dev-python-tools/ev3devcmd), which also uses the ev3devcmd library, lets you 
    * upload/start/stop/download/delete/cleanup programs on the EV3 using a command-line shell on your PC. 
-   * use just any editor together with the ev3dev command-line tool. You don't really need Thonny! All functionality is provided in the [ev3devcmd](ev3devcmd) library. For details see the [use without IDE](use-without-IDE) page.
+   * use just any editor together with the ev3dev command-line tool. You don't really need Thonny! All functionality is provided in the [ev3devcmd](https://github.com/ev3dev-python-tools/ev3devcmd) library. For details see the [use without IDE](use-without-IDE) page.
 
 
 
