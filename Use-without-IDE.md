@@ -1,12 +1,12 @@
-The basic functionality is delivered by the ev3devcmd and the ev3devrpyc packages. \
+The basic functionality is delivered by the ev3devcmd and the ev3devrpyc packages. 
 
-* the [ev3devcmd package](ev3devcmd)  delivers 
+* the [ev3devcmd package](https://github.com/ev3dev-python-tools/ev3devcmd) delivers 
    * the ev3devcmd library delivering the commands {list,upload,download,delete,cleanup,mirror,start,stop,install\_logging,install\_rpyc\_server}
    * the ev3dev command-line tool wrapping  the ev3devcmd library for easy access on the command-line
-* the [ev3dev2simulator package](ev3dev2simulator) delivers two things
+* the [ev3dev2simulator package](https://github.com/ev3dev-python-tools/ev3dev2simulator) delivers two things
     * the ev3dev2 library on the PC which simulates the official ev3dev2 api to   control the EV3 in the simulator. 
     * the EV3 simulator which gives you a graphical simulator of the EV3 on the pc. 
-* the [ev3devrpyc package](ev3devrpyc) delivers the ev3devrpyc library which switches your EV3 program to run the ev3dev2 API in rpyc steering mode.
+* the [ev3devrpyc package](https://github.com/ev3dev-python-tools/ev3devrpyc) delivers the ev3devrpyc library which switches your EV3 program to run the ev3dev2 API in rpyc steering mode.
 
 The thonny-ev3dev plugin just integrates the  functionality of the ev3devcmd and ev3dev2simulator libraries into Thonny using nice buttons, menus and magic commands. The ev3devrpyc library must be imported in your EV3 program if you want it to run on the PC remotely steering the EV3. 
 
