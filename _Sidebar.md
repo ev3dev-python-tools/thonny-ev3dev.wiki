@@ -6,3 +6,4 @@
 ## [Use without IDE](./Use-without-IDE)
 ## [Installation](./Installation)
 ## [Links](./Links)
+## [Credits](./Credits)
