@@ -61,7 +61,7 @@ https://github.com/thonny/thonny/releases/tag/v3.2.6. <br>Note: that newer versi
   * Click Search button – should find https://github.com/ev3dev-python-tools/thonny-ev3dev 
   * Click Install button
 
-* Within the Thonny IDE install the **ev3dev2simulator package** to install the simulated ev3dev2 API we use when running the python program on the PC using the ev3dev2simulator:
+* **For advanced users: this step only needs to be done when you have a different Python Interpreter installed within the Thonny IDE, because the 'ev3dev2simulator' package is also installed by the 'thonny-ev3dev' plugin.**<br> Install the **ev3dev2simulator package** to install the simulated ev3dev2 API we use when running the python program on the PC using the ev3dev2simulator. 
 
   * Tools > Manage **packages** <br>Notice: not "Manage plugins", we are now extending the API we can use in our python programs.
   * In the pop-up window, type in the Search box: ev3dev2simulator
