@@ -14,7 +14,7 @@ The thonny-ev3dev plugin comes with an ev3dev simulator:
 
 [[/images/ev3dev2simulator.png| ev3dev2simulator]]
 
-
+To see the simulator in action watch the following movie: http://www.cs.ru.nl/lab/ev3dev2simulator.html .
 
 ## Features thonny-ev3dev plugin
 * the thonny-ev3dev plugin just like Thonny aims to make things as easy as possible for beginning programmers. For example when uploading a script it asks to add a shebang if it is missing, and automatically makes the file executable on the EV3.
