@@ -109,10 +109,10 @@ Both modes work over the usb cable, but a bluetooth/wifi network connection can 
 
 The thonny-ev3dev plugin, the ev3dev2simulator and the other ev3dev packages have the following dependencies:
 
-* thonny-ev3dev: ['ev3devcmd==1.0.0','ev3dev2simulator']
-* ev3dev2simulator: ['ev3devlogging','arcade==2.1.3','pyobjc;sys.platform=="darwin"','pyyaml','pymunk']
-* ev3devcmd: ['ev3devlogging','paramiko==2.6.0','rpyc==4.1.2']
+* thonny-ev3dev: ['ev3devcmd','ev3dev2simulator']
+* ev3dev2simulator: ['ev3devlogging','arcade','pyyaml','pymunk']
+* ev3devcmd: ['ev3devlogging','paramiko','rpyc']
 * ev3devlogging: [ ]
-* ev3devrpyc: ['rpyc==4.1.2']
+* ev3devrpyc: ['rpyc']
 
 Note: dependencies to modules in the python standard library are not listed.
