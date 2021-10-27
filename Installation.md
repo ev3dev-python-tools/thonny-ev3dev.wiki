@@ -12,7 +12,7 @@ The thonny-ev3dev plugin requires an alternative operating system from a microSD
 
 The thonny-ev3dev plugin requires a pretty new version called 'stretch' of the ev3dev operating system:
 
-1. download [image here](https://github.com/ev3dev/ev3dev/releases/download/ev3dev-stretch-2019-03-03/ev3dev-stretch-ev3-generic-2019-03-03.zip)
+1. download [image here](https://github.com/ev3dev/ev3dev/releases/download/ev3dev-stretch-2019-10-23/ev3dev-stretch-ev3-generic-2019-10-23.zip)
 
 2. install the ev3dev image on the microSD card as described here: http://www.ev3dev.org/docs/getting-started/
 
