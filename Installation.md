@@ -18,7 +18,7 @@ The thonny-ev3dev plugin requires a pretty new version called 'stretch' of the e
 
 Note: thonny-ev3dev requires a least the stretch version of ev3dev because it uses the new brickrun utility to supply starting the program on the ev3 remotely from the Thonny IDE, which then executes in the exact same way on the EV3 as if it was started from the brickman GUI on the EV3 itself.  For details see the [ev3dev-stretch fundamentals page](http://docs.ev3dev.org/en/ev3dev-stretch/programming/fundamentals.html#running-programs). Also only since the stretch version of ev3dev does it [support outputting the stderr to a .err.log file](http://docs.ev3dev.org/en/ev3dev-stretch/programming/fundamentals.html#stderr). 
 
-Note: if you are going to use bluetooth on the EV3 then you may [apply the following fix](https://github.com/ev3dev-python-tools/ev3dev2simulator/wiki/Versions#fix-for-bluetooth-not-available-problem) to the installation.
+Note: if you are going to use bluetooth on the EV3 then you may [apply the following fix](https://github.com/ev3dev-python-tools/ev3dev2simulator/wiki/Matching-EV3-brick-software#fix-for-bluetooth-not-available-problem) to the installation.
 
 ## Enable usb tethering mode on the EV3
 
