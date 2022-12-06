@@ -73,6 +73,8 @@ If you want the latest version possible, you can better do the manual install, b
 
 ### Manually Install Thonny with the ev3dev plugin
 
+Note: For **M1/M2 macs** this installation doesn't work, instead use the portable install above which does work.
+
 * Download and install the Thonny IDE version 3.2.6 from 
 https://github.com/thonny/thonny/releases/tag/v3.2.6. <br>Note: that newer versions probably also work but aren't tested.
 * Start the Thonny IDE
