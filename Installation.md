@@ -61,7 +61,7 @@ At the releases page https://github.com/ev3dev-python-tools/thonny-ev3dev/releas
 Installation:
 
 * In Windows extract the zip file from the release page. Launch the program with thonny.exe
-* In macOS extract the zip file from the release page and simply copy the app bundle to /Applications. Launch the program as usual. Note: if the simulator does not work, then you can upgrade it as follows:
+* In macOS extract the zip file from the release page and simply copy the app bundle to /Applications. Launch the program as usual. Note: on the new M1/M2 macs the simulator does not work. This can be fixed by upgrading as follows:
   * Tools > Manage **packages** <br>Notice: not "Manage plugins", we are now extending the API we can use in our python programs.
   * In the pop-up window, type in the Search box: ev3dev2simulator
   * Click Search button 
