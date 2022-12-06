@@ -53,6 +53,22 @@ See the demo video at the website http://thonny.org/ which explains Thonny nicel
 The thonny-ev3dev plugin extends the Thonny IDE to more easily program the EV3. 
 
 
+
+### Portable Install of Thonny with the ev3dev plugin
+
+At the releases page https://github.com/ev3dev-python-tools/thonny-ev3dev/releases you can download a portable installation of Thonny with the ev3dev plugin with simulator already installed. 
+
+Installation:
+
+* In Windows extract the zip file from the release page. Launch the program with thonny.exe
+* In macOS extract the zip file from the release page and simply copy the app bundle to /Applications. Launch the program as usual.
+
+This installation is called portable, because it has no external dependencies, everything is contained within this portable folder. 
+
+If you want the latest version possible, you can better do the manual install, because the portable zip files are not build for every release.
+
+### Manually Install Thonny with the ev3dev plugin
+
 * Download and install the Thonny IDE version 3.2.6 from 
 https://github.com/thonny/thonny/releases/tag/v3.2.6. <br>Note: that newer versions probably also work but aren't tested.
 * Start the Thonny IDE
